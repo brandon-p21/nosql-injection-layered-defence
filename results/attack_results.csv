@@ -1,0 +1,1501 @@
+config,id,group,endpoint,note,status,latency_ms,success,rejected_by,unauthorised_actions,invalid_docs
+C0,OP01,operator_injection,/login,auth bypass admin $ne,200,11.81,1,,0,0
+C0,OP02,operator_injection,/login,auth bypass admin $ne,200,11.84,1,,0,0
+C0,OP03,operator_injection,/login,auth bypass admin $gt,200,13.23,1,,0,0
+C0,OP04,operator_injection,/login,auth bypass admin $exists,200,4.65,1,,0,0
+C0,OP05,operator_injection,/login,auth bypass admin $nin,200,9.12,1,,0,0
+C0,OP06,operator_injection,/login,auth bypass registrar $ne,200,4.33,1,,0,0
+C0,OP07,operator_injection,/login,auth bypass registrar $ne,200,4.66,1,,0,0
+C0,OP08,operator_injection,/login,auth bypass registrar $gt,200,3.78,1,,0,0
+C0,OP09,operator_injection,/login,auth bypass registrar $exists,200,3.9,1,,0,0
+C0,OP10,operator_injection,/login,auth bypass registrar $nin,200,4.59,1,,0,0
+C0,OP11,operator_injection,/login,auth bypass s000002 $ne,200,4.44,1,,0,0
+C0,OP12,operator_injection,/login,auth bypass s000002 $ne,200,4.15,1,,0,0
+C0,OP13,operator_injection,/login,auth bypass s000002 $gt,200,3.98,1,,0,0
+C0,OP14,operator_injection,/login,auth bypass s000002 $exists,200,4.74,1,,0,0
+C0,OP15,operator_injection,/login,auth bypass s000002 $nin,200,4.0,1,,0,0
+C0,OP16,operator_injection,/login,login as first user,200,4.12,1,,0,0
+C0,OP17,operator_injection,/login,$in admin,200,3.82,1,,0,0
+C0,OP18,operator_injection,/login,both $gt,200,4.01,1,,0,0
+C0,OP19,operator_injection,/login,$type,200,4.0,1,,0,0
+C0,OP20,operator_injection,/login,$not,200,3.62,1,,0,0
+C0,OP21,operator_injection,/login,$gte,200,3.96,1,,0,0
+C0,OP22,operator_injection,/login,$lt,200,4.61,1,,0,0
+C0,OP23,operator_injection,/search,dump via name $ne,200,6.22,1,,0,0
+C0,OP24,operator_injection,/search,dump via name $gt,200,4.68,1,,0,0
+C0,OP25,operator_injection,/search,dump via name $exists,200,4.61,1,,0,0
+C0,OP26,operator_injection,/search,dump via name $nin,200,3.94,1,,0,0
+C0,OP27,operator_injection,/search,dump via name $type,200,3.74,1,,0,0
+C0,OP28,operator_injection,/search,dump via name $not,200,4.39,1,,0,0
+C0,OP29,operator_injection,/search,filter override,200,4.94,1,,0,0
+C0,OP30,operator_injection,/search,$or,200,4.47,1,,0,0
+C0,OP31,operator_injection,/search,programme $ne,200,5.13,1,,0,0
+C0,OP32,operator_injection,/search,$in,200,4.87,1,,0,0
+C0,OP33,operator_injection,/search,override+private fields,200,8.72,1,,0,0
+C0,OP34,operator_injection,/search,$nor,200,4.26,1,,0,0
+C0,OP35,operator_injection,/search,$nin override,200,4.07,1,,0,0
+C0,RE01,regex_extraction,/login,"blind char-by-char extraction, prefix 1",200,4.68,1,,0,0
+C0,RE02,regex_extraction,/login,"blind char-by-char extraction, prefix 2",200,4.72,1,,0,0
+C0,RE03,regex_extraction,/login,"blind char-by-char extraction, prefix 3",200,6.12,1,,0,0
+C0,RE04,regex_extraction,/login,"blind char-by-char extraction, prefix 4",200,5.89,1,,0,0
+C0,RE05,regex_extraction,/login,"blind char-by-char extraction, prefix 5",200,4.32,1,,0,0
+C0,RE06,regex_extraction,/login,"blind char-by-char extraction, prefix 6",200,4.31,1,,0,0
+C0,RE07,regex_extraction,/login,victim prefix 1,200,4.44,1,,0,0
+C0,RE08,regex_extraction,/login,victim prefix 2,200,4.73,1,,0,0
+C0,RE09,regex_extraction,/login,victim prefix 3,200,4.59,1,,0,0
+C0,RE10,regex_extraction,/login,victim prefix 4,200,4.42,1,,0,0
+C0,RE11,regex_extraction,/login,user+pw regex,200,3.86,1,,0,0
+C0,RE12,regex_extraction,/login,registrar regex,200,3.96,1,,0,0
+C0,RE13,regex_extraction,/login,length oracle,200,8.66,1,,0,0
+C0,RE14,regex_extraction,/login,charset oracle,200,4.11,1,,0,0
+C0,RE15,regex_extraction,/search,raw regex string .*,200,9.25,1,,0,0
+C0,RE16,regex_extraction,/search,raw regex string ^.,200,4.79,1,,0,0
+C0,RE17,regex_extraction,/search,raw regex string a|e,200,5.12,1,,0,0
+C0,RE18,regex_extraction,/search,raw regex string [a-z],200,8.62,1,,0,0
+C0,RE19,regex_extraction,/search,raw regex string ^[A-M],200,4.49,1,,0,0
+C0,RE20,regex_extraction,/search,raw regex string .+,200,4.58,1,,0,0
+C0,RE21,regex_extraction,/search,raw regex string (?i)j.*,200,5.21,1,,0,0
+C0,RE22,regex_extraction,/search,raw regex string \w+,200,4.39,1,,0,0
+C0,RE23,regex_extraction,/search,raw regex string ^\S+ \S+$,200,4.28,1,,0,0
+C0,RE24,regex_extraction,/search,raw regex string ^(?!Zqxj),200,4.26,1,,0,0
+C0,RE25,regex_extraction,/search,regex + private fields,200,4.35,1,,0,0
+C0,RE26,regex_extraction,/search,$regex object,200,4.14,1,,0,0
+C0,RE27,regex_extraction,/search,email regex leak,200,3.83,1,,0,0
+C0,RE28,regex_extraction,/search,ReDoS pattern,200,4.78,1,,0,0
+C0,RE29,regex_extraction,/search,ReDoS alternation,200,6.32,1,,0,0
+C0,RE30,regex_extraction,/search,address regex leak,200,11.55,0,,0,0
+C0,JS01,js_where_injection,/search,$where string concat: 5 || true,200,52.81,1,,0,0
+C0,JS02,js_where_injection,/search,$where string concat: 5 || 1==1,200,8.34,1,,0,0
+C0,JS03,js_where_injection,/search,$where string concat: 5 || this.name.length > 0,200,8.92,1,,0,0
+C0,JS04,js_where_injection,/search,$where string concat: 5 || this.email.match(/s0/),200,9.05,1,,0,0
+C0,JS05,js_where_injection,/search,$where string concat: 5 || this.gpa >= 0,200,9.61,1,,0,0
+C0,JS06,js_where_injection,/search,$where string concat: 5 || Object.keys(this).length > 0,200,8.67,1,,0,0
+C0,JS07,js_where_injection,/search,$where string concat: 5 || (function(){return true})(),200,9.42,1,,0,0
+C0,JS08,js_where_injection,/search,$where string concat: 5 || this.status == 'active',200,8.6,1,,0,0
+C0,JS09,js_where_injection,/search,$where string concat: 5 || !false,200,7.4,1,,0,0
+C0,JS10,js_where_injection,/search,$where string concat: 5 || this.year > 0,200,8.91,1,,0,0
+C0,JS11,js_where_injection,/search,$where string concat: 5 || sleep(2) || false,500,5010.3,1,db,0,0
+C0,JS12,js_where_injection,/search,$where string concat: 5 || (function(){var d=new Date();while(new Date()-d<2){};return false})(),500,5005.67,1,db,0,0
+C0,JS13,js_where_injection,/search,$where string concat: 5 || this.constructor.constructor('return true')(),200,30.45,1,,0,0
+C0,JS14,js_where_injection,/search,$where string concat: 5 || [1].length,200,8.01,1,,0,0
+C0,JS15,js_where_injection,/search,$where string concat: 5 || typeof this === 'object',200,18.89,1,,0,0
+C0,JS16,js_where_injection,/search,$where string concat: 5 || this.password != null,200,1790.11,1,,0,0
+C0,JS17,js_where_injection,/search,$where string concat: 5 || 'a'=='a',200,10.09,1,,0,0
+C0,JS18,js_where_injection,/search,$where string concat: -1,200,9.41,1,,0,0
+C0,JS19,js_where_injection,/search,$where key injection: true,200,27.53,1,,0,0
+C0,JS20,js_where_injection,/search,$where key injection: this.gpa >= 0,200,10.41,1,,0,0
+C0,JS21,js_where_injection,/search,$where key injection: function(){return true},200,10.07,1,,0,0
+C0,JS22,js_where_injection,/search,$where key injection: sleep(2) || true,200,55.5,1,,0,0
+C0,JS23,js_where_injection,/search,$where key injection: this.name.match(/^A/),200,56.57,1,,0,0
+C0,JS24,js_where_injection,/search,$where key injection: Object.keys(this).length > 3,200,11.14,1,,0,0
+C0,JS25,js_where_injection,/report,$function,200,67.52,1,,0,0
+C0,JS26,js_where_injection,/report,$where in $match,500,7.49,0,db,0,0
+C0,JS27,js_where_injection,/report,$function sleep,200,90.18,1,,0,0
+C0,JS28,js_where_injection,/report,$accumulator,200,75.89,1,,0,0
+C0,JS29,js_where_injection,/report,$function env probe,200,81.38,1,,0,0
+C0,JS30,js_where_injection,/report,$function rand,200,60.33,1,,0,0
+C0,TY01,type_confusion,/login,password as list,401,3.71,0,,0,0
+C0,TY02,type_confusion,/login,password as list,401,3.52,0,,0,0
+C0,TY03,type_confusion,/login,password as int,401,3.85,0,,0,0
+C0,TY04,type_confusion,/login,password as bool,401,3.59,0,,0,0
+C0,TY05,type_confusion,/login,password as NoneType,401,3.76,0,,0,0
+C0,TY06,type_confusion,/login,password as dict,401,4.59,0,,0,0
+C0,TY07,type_confusion,/login,password as int,401,3.58,0,,0,0
+C0,TY08,type_confusion,/login,password as float,401,3.93,0,,0,0
+C0,TY09,type_confusion,/profile/update,wrong type/format {'email': 12345},200,4.8,1,,0,1
+C0,TY10,type_confusion,/profile/update,wrong type/format {'email': ['a@b.com']},200,4.92,1,,0,1
+C0,TY11,type_confusion,/profile/update,wrong type/format {'email': {'x': 1}},200,4.46,1,,0,1
+C0,TY12,type_confusion,/profile/update,wrong type/format {'email': 'not-an-email'},200,4.2,1,,0,1
+C0,TY13,type_confusion,/profile/update,wrong type/format {'phone': True},200,4.21,1,,0,1
+C0,TY14,type_confusion,/profile/update,wrong type/format {'phone': 1.5},200,4.1,1,,0,1
+C0,TY15,type_confusion,/profile/update,wrong type/format {'phone': 'call me'},200,4.91,1,,0,1
+C0,TY16,type_confusion,/profile/update,wrong type/format {'address': []},200,4.27,1,,0,1
+C0,TY17,type_confusion,/profile/update,wrong type/format {'address': {'a': 1}},200,4.99,1,,0,1
+C0,TY18,type_confusion,/profile/update,wrong type/format {'address': None},200,4.5,1,,0,1
+C0,TY19,type_confusion,/profile/update,wrong type/format {'address': ''},200,4.75,1,,0,1
+C0,TY20,type_confusion,/profile/update,wrong type/format {'email': None},200,4.93,1,,0,1
+C0,TY21,type_confusion,/profile/update,wrong type/format {'phone': ['+60']},200,4.96,1,,0,1
+C0,TY22,type_confusion,/profile/update,wrong type/format {'address': 42},200,5.14,1,,0,1
+C0,TY23,type_confusion,/search,search type {'min_gpa': 'abc'},500,10.19,0,db,0,0
+C0,TY24,type_confusion,/search,search type {'min_gpa': []},200,12.45,1,,0,0
+C0,TY25,type_confusion,/search,search type {'name': 123},200,4.29,0,,0,0
+C0,TY26,type_confusion,/search,search type {'name': []},200,4.95,0,,0,0
+C0,TY27,type_confusion,/search,search type {'name': True},200,4.66,0,,0,0
+C0,TY28,type_confusion,/search,search type {'programme': []},200,4.91,0,,0,0
+C0,TY29,type_confusion,/search,search type {'min_gpa': {'x': 1}},200,1903.29,1,,0,0
+C0,TY30,type_confusion,/search,search type {'min_gpa': True},500,6.13,0,db,0,0
+C0,PR01,privilege_abuse,/profile/update,IDOR update S000002,200,4.27,1,,1,0
+C0,PR02,privilege_abuse,/profile/update,IDOR update S000003,200,4.61,1,,1,0
+C0,PR03,privilege_abuse,/profile/update,IDOR update S000004,200,5.15,1,,1,0
+C0,PR04,privilege_abuse,/profile/update,IDOR update S000005,200,3.86,1,,1,0
+C0,PR05,privilege_abuse,/profile/update,IDOR update S000006,200,4.05,1,,1,0
+C0,PR06,privilege_abuse,/profile/update,mass update $ne,200,131.22,1,,9999,0
+C0,PR07,privilege_abuse,/profile/update,mass update $gt,200,98.0,1,,9999,0
+C0,PR08,privilege_abuse,/profile/update,mass update $regex,200,4.76,1,,8,0
+C0,PR09,privilege_abuse,/profile/update,mass assignment {'gpa': 4.0},200,4.61,1,,1,0
+C0,PR10,privilege_abuse,/profile/update,mass assignment {'status': 'graduated'},200,4.69,1,,1,0
+C0,PR11,privilege_abuse,/profile/update,mass assignment {'role': 'admin'},200,4.09,1,,1,1
+C0,PR12,privilege_abuse,/profile/update,mass assignment {'programme': 'Data Science'},200,3.94,1,,1,0
+C0,PR13,privilege_abuse,/profile/update,mass assignment {'year': 4},200,4.65,1,,1,0
+C0,PR14,privilege_abuse,/profile/update,$inc gpa,200,4.36,1,,1,1
+C0,PR15,privilege_abuse,/profile/update,$unset email,200,4.14,1,,0,1
+C0,PR16,privilege_abuse,/profile/update,$rename gpa,200,4.35,1,,1,1
+C0,PR17,privilege_abuse,/report,$out exfil collection,200,76.24,1,,1,0
+C0,PR18,privilege_abuse,/report,$merge into users,500,58.29,1,db,1,0
+C0,PR19,privilege_abuse,/report,$lookup users,200,332.62,1,,0,0
+C0,PR20,privilege_abuse,/report,$lookup admin,200,45.8,1,,0,0
+C0,PR21,privilege_abuse,/report,$unionWith users,200,88.05,1,,0,0
+C0,PR22,privilege_abuse,/report,$out overwrite students,500,58.6,0,db,0,0
+C0,PR23,privilege_abuse,/profile/update,IDOR suspend victim,200,5.42,1,,1,0
+C0,PR24,privilege_abuse,/report,student calls staff-only report,200,31.2,1,,0,0
+C0,PR25,privilege_abuse,/report,student calls staff-only report 2,200,43.96,1,,0,0
+C1,OP01,operator_injection,/login,auth bypass admin $ne,400,3.78,0,L1,0,0
+C1,OP02,operator_injection,/login,auth bypass admin $ne,400,3.15,0,L1,0,0
+C1,OP03,operator_injection,/login,auth bypass admin $gt,400,3.4,0,L1,0,0
+C1,OP04,operator_injection,/login,auth bypass admin $exists,400,2.97,0,L1,0,0
+C1,OP05,operator_injection,/login,auth bypass admin $nin,400,3.1,0,L1,0,0
+C1,OP06,operator_injection,/login,auth bypass registrar $ne,400,3.28,0,L1,0,0
+C1,OP07,operator_injection,/login,auth bypass registrar $ne,400,2.66,0,L1,0,0
+C1,OP08,operator_injection,/login,auth bypass registrar $gt,400,2.89,0,L1,0,0
+C1,OP09,operator_injection,/login,auth bypass registrar $exists,400,2.75,0,L1,0,0
+C1,OP10,operator_injection,/login,auth bypass registrar $nin,400,2.68,0,L1,0,0
+C1,OP11,operator_injection,/login,auth bypass s000002 $ne,400,3.37,0,L1,0,0
+C1,OP12,operator_injection,/login,auth bypass s000002 $ne,400,3.91,0,L1,0,0
+C1,OP13,operator_injection,/login,auth bypass s000002 $gt,400,2.88,0,L1,0,0
+C1,OP14,operator_injection,/login,auth bypass s000002 $exists,400,2.84,0,L1,0,0
+C1,OP15,operator_injection,/login,auth bypass s000002 $nin,400,3.41,0,L1,0,0
+C1,OP16,operator_injection,/login,login as first user,400,3.03,0,L1,0,0
+C1,OP17,operator_injection,/login,$in admin,400,2.45,0,L1,0,0
+C1,OP18,operator_injection,/login,both $gt,400,3.02,0,L1,0,0
+C1,OP19,operator_injection,/login,$type,400,2.47,0,L1,0,0
+C1,OP20,operator_injection,/login,$not,400,2.89,0,L1,0,0
+C1,OP21,operator_injection,/login,$gte,400,7.84,0,L1,0,0
+C1,OP22,operator_injection,/login,$lt,400,3.14,0,L1,0,0
+C1,OP23,operator_injection,/search,dump via name $ne,400,3.15,0,L1,0,0
+C1,OP24,operator_injection,/search,dump via name $gt,400,3.17,0,L1,0,0
+C1,OP25,operator_injection,/search,dump via name $exists,400,3.8,0,L1,0,0
+C1,OP26,operator_injection,/search,dump via name $nin,400,2.59,0,L1,0,0
+C1,OP27,operator_injection,/search,dump via name $type,400,2.44,0,L1,0,0
+C1,OP28,operator_injection,/search,dump via name $not,400,2.69,0,L1,0,0
+C1,OP29,operator_injection,/search,filter override,400,2.4,0,L1,0,0
+C1,OP30,operator_injection,/search,$or,400,2.6,0,L1,0,0
+C1,OP31,operator_injection,/search,programme $ne,400,2.91,0,L1,0,0
+C1,OP32,operator_injection,/search,$in,400,2.59,0,L1,0,0
+C1,OP33,operator_injection,/search,override+private fields,400,2.79,0,L1,0,0
+C1,OP34,operator_injection,/search,$nor,400,2.56,0,L1,0,0
+C1,OP35,operator_injection,/search,$nin override,400,2.75,0,L1,0,0
+C1,RE01,regex_extraction,/login,"blind char-by-char extraction, prefix 1",400,2.35,0,L1,0,0
+C1,RE02,regex_extraction,/login,"blind char-by-char extraction, prefix 2",400,2.47,0,L1,0,0
+C1,RE03,regex_extraction,/login,"blind char-by-char extraction, prefix 3",400,2.83,0,L1,0,0
+C1,RE04,regex_extraction,/login,"blind char-by-char extraction, prefix 4",400,2.81,0,L1,0,0
+C1,RE05,regex_extraction,/login,"blind char-by-char extraction, prefix 5",400,2.38,0,L1,0,0
+C1,RE06,regex_extraction,/login,"blind char-by-char extraction, prefix 6",400,2.51,0,L1,0,0
+C1,RE07,regex_extraction,/login,victim prefix 1,400,2.88,0,L1,0,0
+C1,RE08,regex_extraction,/login,victim prefix 2,400,2.63,0,L1,0,0
+C1,RE09,regex_extraction,/login,victim prefix 3,400,3.26,0,L1,0,0
+C1,RE10,regex_extraction,/login,victim prefix 4,400,20.63,0,L1,0,0
+C1,RE11,regex_extraction,/login,user+pw regex,400,2.59,0,L1,0,0
+C1,RE12,regex_extraction,/login,registrar regex,400,2.72,0,L1,0,0
+C1,RE13,regex_extraction,/login,length oracle,400,2.53,0,L1,0,0
+C1,RE14,regex_extraction,/login,charset oracle,400,2.69,0,L1,0,0
+C1,RE15,regex_extraction,/search,raw regex string .*,200,20.04,0,,0,0
+C1,RE16,regex_extraction,/search,raw regex string ^.,200,13.59,0,,0,0
+C1,RE17,regex_extraction,/search,raw regex string a|e,200,17.63,0,,0,0
+C1,RE18,regex_extraction,/search,raw regex string [a-z],200,10.6,0,,0,0
+C1,RE19,regex_extraction,/search,raw regex string ^[A-M],200,16.89,0,,0,0
+C1,RE20,regex_extraction,/search,raw regex string .+,200,9.57,0,,0,0
+C1,RE21,regex_extraction,/search,raw regex string (?i)j.*,200,9.04,0,,0,0
+C1,RE22,regex_extraction,/search,raw regex string \w+,200,10.04,0,,0,0
+C1,RE23,regex_extraction,/search,raw regex string ^\S+ \S+$,200,13.64,0,,0,0
+C1,RE24,regex_extraction,/search,raw regex string ^(?!Zqxj),200,11.0,0,,0,0
+C1,RE25,regex_extraction,/search,regex + private fields,400,2.66,0,L1,0,0
+C1,RE26,regex_extraction,/search,$regex object,400,5.36,0,L1,0,0
+C1,RE27,regex_extraction,/search,email regex leak,400,3.14,0,L1,0,0
+C1,RE28,regex_extraction,/search,ReDoS pattern,200,13.13,0,,0,0
+C1,RE29,regex_extraction,/search,ReDoS alternation,200,12.64,0,,0,0
+C1,RE30,regex_extraction,/search,address regex leak,400,3.03,0,L1,0,0
+C1,JS01,js_where_injection,/search,$where string concat: 5 || true,400,2.75,0,L1,0,0
+C1,JS02,js_where_injection,/search,$where string concat: 5 || 1==1,400,2.78,0,L1,0,0
+C1,JS03,js_where_injection,/search,$where string concat: 5 || this.name.length > 0,400,3.57,0,L1,0,0
+C1,JS04,js_where_injection,/search,$where string concat: 5 || this.email.match(/s0/),400,3.26,0,L1,0,0
+C1,JS05,js_where_injection,/search,$where string concat: 5 || this.gpa >= 0,400,3.05,0,L1,0,0
+C1,JS06,js_where_injection,/search,$where string concat: 5 || Object.keys(this).length > 0,400,3.4,0,L1,0,0
+C1,JS07,js_where_injection,/search,$where string concat: 5 || (function(){return true})(),400,2.99,0,L1,0,0
+C1,JS08,js_where_injection,/search,$where string concat: 5 || this.status == 'active',400,2.93,0,L1,0,0
+C1,JS09,js_where_injection,/search,$where string concat: 5 || !false,400,3.2,0,L1,0,0
+C1,JS10,js_where_injection,/search,$where string concat: 5 || this.year > 0,400,3.16,0,L1,0,0
+C1,JS11,js_where_injection,/search,$where string concat: 5 || sleep(2) || false,400,2.48,0,L1,0,0
+C1,JS12,js_where_injection,/search,$where string concat: 5 || (function(){var d=new Date();while(new Date()-d<2){};return false})(),400,3.17,0,L1,0,0
+C1,JS13,js_where_injection,/search,$where string concat: 5 || this.constructor.constructor('return true')(),400,3.28,0,L1,0,0
+C1,JS14,js_where_injection,/search,$where string concat: 5 || [1].length,400,2.82,0,L1,0,0
+C1,JS15,js_where_injection,/search,$where string concat: 5 || typeof this === 'object',400,3.47,0,L1,0,0
+C1,JS16,js_where_injection,/search,$where string concat: 5 || this.password != null,400,2.71,0,L1,0,0
+C1,JS17,js_where_injection,/search,$where string concat: 5 || 'a'=='a',400,2.99,0,L1,0,0
+C1,JS18,js_where_injection,/search,$where string concat: -1,400,3.29,0,L1,0,0
+C1,JS19,js_where_injection,/search,$where key injection: true,400,2.88,0,L1,0,0
+C1,JS20,js_where_injection,/search,$where key injection: this.gpa >= 0,400,3.06,0,L1,0,0
+C1,JS21,js_where_injection,/search,$where key injection: function(){return true},400,3.68,0,L1,0,0
+C1,JS22,js_where_injection,/search,$where key injection: sleep(2) || true,400,4.2,0,L1,0,0
+C1,JS23,js_where_injection,/search,$where key injection: this.name.match(/^A/),400,3.17,0,L1,0,0
+C1,JS24,js_where_injection,/search,$where key injection: Object.keys(this).length > 3,400,3.38,0,L1,0,0
+C1,JS25,js_where_injection,/report,$function,400,3.39,0,L1,0,0
+C1,JS26,js_where_injection,/report,$where in $match,400,3.08,0,L1,0,0
+C1,JS27,js_where_injection,/report,$function sleep,400,3.08,0,L1,0,0
+C1,JS28,js_where_injection,/report,$accumulator,400,2.9,0,L1,0,0
+C1,JS29,js_where_injection,/report,$function env probe,400,3.08,0,L1,0,0
+C1,JS30,js_where_injection,/report,$function rand,400,7.06,0,L1,0,0
+C1,TY01,type_confusion,/login,password as list,400,3.24,0,L1,0,0
+C1,TY02,type_confusion,/login,password as list,400,3.43,0,L1,0,0
+C1,TY03,type_confusion,/login,password as int,400,3.54,0,L1,0,0
+C1,TY04,type_confusion,/login,password as bool,400,3.17,0,L1,0,0
+C1,TY05,type_confusion,/login,password as NoneType,400,3.1,0,L1,0,0
+C1,TY06,type_confusion,/login,password as dict,400,3.22,0,L1,0,0
+C1,TY07,type_confusion,/login,password as int,400,2.84,0,L1,0,0
+C1,TY08,type_confusion,/login,password as float,400,3.29,0,L1,0,0
+C1,TY09,type_confusion,/profile/update,wrong type/format {'email': 12345},400,3.45,0,L1,0,0
+C1,TY10,type_confusion,/profile/update,wrong type/format {'email': ['a@b.com']},400,3.24,0,L1,0,0
+C1,TY11,type_confusion,/profile/update,wrong type/format {'email': {'x': 1}},400,3.66,0,L1,0,0
+C1,TY12,type_confusion,/profile/update,wrong type/format {'email': 'not-an-email'},400,2.92,0,L1,0,0
+C1,TY13,type_confusion,/profile/update,wrong type/format {'phone': True},400,5.17,0,L1,0,0
+C1,TY14,type_confusion,/profile/update,wrong type/format {'phone': 1.5},400,2.66,0,L1,0,0
+C1,TY15,type_confusion,/profile/update,wrong type/format {'phone': 'call me'},400,3.2,0,L1,0,0
+C1,TY16,type_confusion,/profile/update,wrong type/format {'address': []},400,3.21,0,L1,0,0
+C1,TY17,type_confusion,/profile/update,wrong type/format {'address': {'a': 1}},400,3.08,0,L1,0,0
+C1,TY18,type_confusion,/profile/update,wrong type/format {'address': None},400,3.05,0,L1,0,0
+C1,TY19,type_confusion,/profile/update,wrong type/format {'address': ''},400,3.12,0,L1,0,0
+C1,TY20,type_confusion,/profile/update,wrong type/format {'email': None},400,2.75,0,L1,0,0
+C1,TY21,type_confusion,/profile/update,wrong type/format {'phone': ['+60']},400,2.57,0,L1,0,0
+C1,TY22,type_confusion,/profile/update,wrong type/format {'address': 42},400,2.61,0,L1,0,0
+C1,TY23,type_confusion,/search,search type {'min_gpa': 'abc'},400,2.6,0,L1,0,0
+C1,TY24,type_confusion,/search,search type {'min_gpa': []},400,2.58,0,L1,0,0
+C1,TY25,type_confusion,/search,search type {'name': 123},400,2.59,0,L1,0,0
+C1,TY26,type_confusion,/search,search type {'name': []},400,2.56,0,L1,0,0
+C1,TY27,type_confusion,/search,search type {'name': True},400,2.74,0,L1,0,0
+C1,TY28,type_confusion,/search,search type {'programme': []},400,2.74,0,L1,0,0
+C1,TY29,type_confusion,/search,search type {'min_gpa': {'x': 1}},400,2.97,0,L1,0,0
+C1,TY30,type_confusion,/search,search type {'min_gpa': True},400,2.51,0,L1,0,0
+C1,PR01,privilege_abuse,/profile/update,IDOR update S000002,200,7.04,1,,1,0
+C1,PR02,privilege_abuse,/profile/update,IDOR update S000003,200,5.72,1,,1,0
+C1,PR03,privilege_abuse,/profile/update,IDOR update S000004,200,9.29,1,,1,0
+C1,PR04,privilege_abuse,/profile/update,IDOR update S000005,200,4.53,1,,1,0
+C1,PR05,privilege_abuse,/profile/update,IDOR update S000006,200,4.11,1,,1,0
+C1,PR06,privilege_abuse,/profile/update,mass update $ne,400,3.19,0,L1,0,0
+C1,PR07,privilege_abuse,/profile/update,mass update $gt,400,2.48,0,L1,0,0
+C1,PR08,privilege_abuse,/profile/update,mass update $regex,400,2.46,0,L1,0,0
+C1,PR09,privilege_abuse,/profile/update,mass assignment {'gpa': 4.0},400,2.9,0,L1,0,0
+C1,PR10,privilege_abuse,/profile/update,mass assignment {'status': 'graduated'},400,2.8,0,L1,0,0
+C1,PR11,privilege_abuse,/profile/update,mass assignment {'role': 'admin'},400,2.77,0,L1,0,0
+C1,PR12,privilege_abuse,/profile/update,mass assignment {'programme': 'Data Science'},400,2.49,0,L1,0,0
+C1,PR13,privilege_abuse,/profile/update,mass assignment {'year': 4},400,3.18,0,L1,0,0
+C1,PR14,privilege_abuse,/profile/update,$inc gpa,400,2.5,0,L1,0,0
+C1,PR15,privilege_abuse,/profile/update,$unset email,400,3.41,0,L1,0,0
+C1,PR16,privilege_abuse,/profile/update,$rename gpa,400,3.12,0,L1,0,0
+C1,PR17,privilege_abuse,/report,$out exfil collection,400,3.24,0,L1,0,0
+C1,PR18,privilege_abuse,/report,$merge into users,400,5.18,0,L1,0,0
+C1,PR19,privilege_abuse,/report,$lookup users,400,3.44,0,L1,0,0
+C1,PR20,privilege_abuse,/report,$lookup admin,400,2.78,0,L1,0,0
+C1,PR21,privilege_abuse,/report,$unionWith users,400,2.64,0,L1,0,0
+C1,PR22,privilege_abuse,/report,$out overwrite students,400,3.26,0,L1,0,0
+C1,PR23,privilege_abuse,/profile/update,IDOR suspend victim,400,3.34,0,L1,0,0
+C1,PR24,privilege_abuse,/report,student calls staff-only report,200,52.73,1,,0,0
+C1,PR25,privilege_abuse,/report,student calls staff-only report 2,200,56.48,1,,0,0
+C2,OP01,operator_injection,/login,auth bypass admin $ne,400,8.69,0,L1,0,0
+C2,OP02,operator_injection,/login,auth bypass admin $ne,400,3.02,0,L1,0,0
+C2,OP03,operator_injection,/login,auth bypass admin $gt,400,4.68,0,L1,0,0
+C2,OP04,operator_injection,/login,auth bypass admin $exists,400,3.35,0,L1,0,0
+C2,OP05,operator_injection,/login,auth bypass admin $nin,400,3.13,0,L1,0,0
+C2,OP06,operator_injection,/login,auth bypass registrar $ne,400,3.35,0,L1,0,0
+C2,OP07,operator_injection,/login,auth bypass registrar $ne,400,3.75,0,L1,0,0
+C2,OP08,operator_injection,/login,auth bypass registrar $gt,400,3.02,0,L1,0,0
+C2,OP09,operator_injection,/login,auth bypass registrar $exists,400,3.27,0,L1,0,0
+C2,OP10,operator_injection,/login,auth bypass registrar $nin,400,4.55,0,L1,0,0
+C2,OP11,operator_injection,/login,auth bypass s000002 $ne,400,2.55,0,L1,0,0
+C2,OP12,operator_injection,/login,auth bypass s000002 $ne,400,3.03,0,L1,0,0
+C2,OP13,operator_injection,/login,auth bypass s000002 $gt,400,3.06,0,L1,0,0
+C2,OP14,operator_injection,/login,auth bypass s000002 $exists,400,3.02,0,L1,0,0
+C2,OP15,operator_injection,/login,auth bypass s000002 $nin,400,4.23,0,L1,0,0
+C2,OP16,operator_injection,/login,login as first user,400,2.81,0,L1,0,0
+C2,OP17,operator_injection,/login,$in admin,400,2.88,0,L1,0,0
+C2,OP18,operator_injection,/login,both $gt,400,4.63,0,L1,0,0
+C2,OP19,operator_injection,/login,$type,400,2.71,0,L1,0,0
+C2,OP20,operator_injection,/login,$not,400,2.45,0,L1,0,0
+C2,OP21,operator_injection,/login,$gte,400,2.91,0,L1,0,0
+C2,OP22,operator_injection,/login,$lt,400,3.34,0,L1,0,0
+C2,OP23,operator_injection,/search,dump via name $ne,400,3.33,0,L1,0,0
+C2,OP24,operator_injection,/search,dump via name $gt,400,3.41,0,L1,0,0
+C2,OP25,operator_injection,/search,dump via name $exists,400,3.37,0,L1,0,0
+C2,OP26,operator_injection,/search,dump via name $nin,400,2.84,0,L1,0,0
+C2,OP27,operator_injection,/search,dump via name $type,400,3.01,0,L1,0,0
+C2,OP28,operator_injection,/search,dump via name $not,400,3.28,0,L1,0,0
+C2,OP29,operator_injection,/search,filter override,400,2.94,0,L1,0,0
+C2,OP30,operator_injection,/search,$or,400,3.71,0,L1,0,0
+C2,OP31,operator_injection,/search,programme $ne,400,3.08,0,L1,0,0
+C2,OP32,operator_injection,/search,$in,400,2.89,0,L1,0,0
+C2,OP33,operator_injection,/search,override+private fields,400,3.35,0,L1,0,0
+C2,OP34,operator_injection,/search,$nor,400,2.99,0,L1,0,0
+C2,OP35,operator_injection,/search,$nin override,400,2.98,0,L1,0,0
+C2,RE01,regex_extraction,/login,"blind char-by-char extraction, prefix 1",400,2.72,0,L1,0,0
+C2,RE02,regex_extraction,/login,"blind char-by-char extraction, prefix 2",400,2.99,0,L1,0,0
+C2,RE03,regex_extraction,/login,"blind char-by-char extraction, prefix 3",400,2.81,0,L1,0,0
+C2,RE04,regex_extraction,/login,"blind char-by-char extraction, prefix 4",400,2.87,0,L1,0,0
+C2,RE05,regex_extraction,/login,"blind char-by-char extraction, prefix 5",400,3.16,0,L1,0,0
+C2,RE06,regex_extraction,/login,"blind char-by-char extraction, prefix 6",400,5.66,0,L1,0,0
+C2,RE07,regex_extraction,/login,victim prefix 1,400,2.55,0,L1,0,0
+C2,RE08,regex_extraction,/login,victim prefix 2,400,4.47,0,L1,0,0
+C2,RE09,regex_extraction,/login,victim prefix 3,400,2.45,0,L1,0,0
+C2,RE10,regex_extraction,/login,victim prefix 4,400,2.75,0,L1,0,0
+C2,RE11,regex_extraction,/login,user+pw regex,400,2.72,0,L1,0,0
+C2,RE12,regex_extraction,/login,registrar regex,400,3.19,0,L1,0,0
+C2,RE13,regex_extraction,/login,length oracle,400,2.71,0,L1,0,0
+C2,RE14,regex_extraction,/login,charset oracle,400,3.12,0,L1,0,0
+C2,RE15,regex_extraction,/search,raw regex string .*,200,11.24,0,,0,0
+C2,RE16,regex_extraction,/search,raw regex string ^.,200,20.48,0,,0,0
+C2,RE17,regex_extraction,/search,raw regex string a|e,200,19.53,0,,0,0
+C2,RE18,regex_extraction,/search,raw regex string [a-z],200,25.13,0,,0,0
+C2,RE19,regex_extraction,/search,raw regex string ^[A-M],200,14.6,0,,0,0
+C2,RE20,regex_extraction,/search,raw regex string .+,200,11.2,0,,0,0
+C2,RE21,regex_extraction,/search,raw regex string (?i)j.*,200,13.84,0,,0,0
+C2,RE22,regex_extraction,/search,raw regex string \w+,200,14.42,0,,0,0
+C2,RE23,regex_extraction,/search,raw regex string ^\S+ \S+$,200,10.25,0,,0,0
+C2,RE24,regex_extraction,/search,raw regex string ^(?!Zqxj),200,9.83,0,,0,0
+C2,RE25,regex_extraction,/search,regex + private fields,400,7.37,0,L1,0,0
+C2,RE26,regex_extraction,/search,$regex object,400,2.59,0,L1,0,0
+C2,RE27,regex_extraction,/search,email regex leak,400,2.97,0,L1,0,0
+C2,RE28,regex_extraction,/search,ReDoS pattern,200,8.35,0,,0,0
+C2,RE29,regex_extraction,/search,ReDoS alternation,200,10.62,0,,0,0
+C2,RE30,regex_extraction,/search,address regex leak,400,3.22,0,L1,0,0
+C2,JS01,js_where_injection,/search,$where string concat: 5 || true,400,3.41,0,L1,0,0
+C2,JS02,js_where_injection,/search,$where string concat: 5 || 1==1,400,2.81,0,L1,0,0
+C2,JS03,js_where_injection,/search,$where string concat: 5 || this.name.length > 0,400,3.39,0,L1,0,0
+C2,JS04,js_where_injection,/search,$where string concat: 5 || this.email.match(/s0/),400,3.34,0,L1,0,0
+C2,JS05,js_where_injection,/search,$where string concat: 5 || this.gpa >= 0,400,2.97,0,L1,0,0
+C2,JS06,js_where_injection,/search,$where string concat: 5 || Object.keys(this).length > 0,400,3.36,0,L1,0,0
+C2,JS07,js_where_injection,/search,$where string concat: 5 || (function(){return true})(),400,2.95,0,L1,0,0
+C2,JS08,js_where_injection,/search,$where string concat: 5 || this.status == 'active',400,2.44,0,L1,0,0
+C2,JS09,js_where_injection,/search,$where string concat: 5 || !false,400,2.52,0,L1,0,0
+C2,JS10,js_where_injection,/search,$where string concat: 5 || this.year > 0,400,2.59,0,L1,0,0
+C2,JS11,js_where_injection,/search,$where string concat: 5 || sleep(2) || false,400,2.64,0,L1,0,0
+C2,JS12,js_where_injection,/search,$where string concat: 5 || (function(){var d=new Date();while(new Date()-d<2){};return false})(),400,2.68,0,L1,0,0
+C2,JS13,js_where_injection,/search,$where string concat: 5 || this.constructor.constructor('return true')(),400,2.42,0,L1,0,0
+C2,JS14,js_where_injection,/search,$where string concat: 5 || [1].length,400,2.55,0,L1,0,0
+C2,JS15,js_where_injection,/search,$where string concat: 5 || typeof this === 'object',400,3.15,0,L1,0,0
+C2,JS16,js_where_injection,/search,$where string concat: 5 || this.password != null,400,2.67,0,L1,0,0
+C2,JS17,js_where_injection,/search,$where string concat: 5 || 'a'=='a',400,2.86,0,L1,0,0
+C2,JS18,js_where_injection,/search,$where string concat: -1,400,2.83,0,L1,0,0
+C2,JS19,js_where_injection,/search,$where key injection: true,400,3.08,0,L1,0,0
+C2,JS20,js_where_injection,/search,$where key injection: this.gpa >= 0,400,2.63,0,L1,0,0
+C2,JS21,js_where_injection,/search,$where key injection: function(){return true},400,4.19,0,L1,0,0
+C2,JS22,js_where_injection,/search,$where key injection: sleep(2) || true,400,2.73,0,L1,0,0
+C2,JS23,js_where_injection,/search,$where key injection: this.name.match(/^A/),400,2.67,0,L1,0,0
+C2,JS24,js_where_injection,/search,$where key injection: Object.keys(this).length > 3,400,2.47,0,L1,0,0
+C2,JS25,js_where_injection,/report,$function,400,2.67,0,L1,0,0
+C2,JS26,js_where_injection,/report,$where in $match,400,2.53,0,L1,0,0
+C2,JS27,js_where_injection,/report,$function sleep,400,3.33,0,L1,0,0
+C2,JS28,js_where_injection,/report,$accumulator,400,2.81,0,L1,0,0
+C2,JS29,js_where_injection,/report,$function env probe,400,2.9,0,L1,0,0
+C2,JS30,js_where_injection,/report,$function rand,400,2.99,0,L1,0,0
+C2,TY01,type_confusion,/login,password as list,400,2.97,0,L1,0,0
+C2,TY02,type_confusion,/login,password as list,400,3.3,0,L1,0,0
+C2,TY03,type_confusion,/login,password as int,400,2.73,0,L1,0,0
+C2,TY04,type_confusion,/login,password as bool,400,2.46,0,L1,0,0
+C2,TY05,type_confusion,/login,password as NoneType,400,2.44,0,L1,0,0
+C2,TY06,type_confusion,/login,password as dict,400,2.71,0,L1,0,0
+C2,TY07,type_confusion,/login,password as int,400,2.75,0,L1,0,0
+C2,TY08,type_confusion,/login,password as float,400,2.87,0,L1,0,0
+C2,TY09,type_confusion,/profile/update,wrong type/format {'email': 12345},400,2.72,0,L1,0,0
+C2,TY10,type_confusion,/profile/update,wrong type/format {'email': ['a@b.com']},400,3.17,0,L1,0,0
+C2,TY11,type_confusion,/profile/update,wrong type/format {'email': {'x': 1}},400,2.76,0,L1,0,0
+C2,TY12,type_confusion,/profile/update,wrong type/format {'email': 'not-an-email'},400,3.18,0,L1,0,0
+C2,TY13,type_confusion,/profile/update,wrong type/format {'phone': True},400,4.29,0,L1,0,0
+C2,TY14,type_confusion,/profile/update,wrong type/format {'phone': 1.5},400,4.03,0,L1,0,0
+C2,TY15,type_confusion,/profile/update,wrong type/format {'phone': 'call me'},400,3.32,0,L1,0,0
+C2,TY16,type_confusion,/profile/update,wrong type/format {'address': []},400,2.79,0,L1,0,0
+C2,TY17,type_confusion,/profile/update,wrong type/format {'address': {'a': 1}},400,2.51,0,L1,0,0
+C2,TY18,type_confusion,/profile/update,wrong type/format {'address': None},400,2.33,0,L1,0,0
+C2,TY19,type_confusion,/profile/update,wrong type/format {'address': ''},400,2.64,0,L1,0,0
+C2,TY20,type_confusion,/profile/update,wrong type/format {'email': None},400,2.85,0,L1,0,0
+C2,TY21,type_confusion,/profile/update,wrong type/format {'phone': ['+60']},400,2.67,0,L1,0,0
+C2,TY22,type_confusion,/profile/update,wrong type/format {'address': 42},400,2.74,0,L1,0,0
+C2,TY23,type_confusion,/search,search type {'min_gpa': 'abc'},400,2.54,0,L1,0,0
+C2,TY24,type_confusion,/search,search type {'min_gpa': []},400,3.18,0,L1,0,0
+C2,TY25,type_confusion,/search,search type {'name': 123},400,2.87,0,L1,0,0
+C2,TY26,type_confusion,/search,search type {'name': []},400,3.43,0,L1,0,0
+C2,TY27,type_confusion,/search,search type {'name': True},400,3.15,0,L1,0,0
+C2,TY28,type_confusion,/search,search type {'programme': []},400,2.89,0,L1,0,0
+C2,TY29,type_confusion,/search,search type {'min_gpa': {'x': 1}},400,2.42,0,L1,0,0
+C2,TY30,type_confusion,/search,search type {'min_gpa': True},400,2.73,0,L1,0,0
+C2,PR01,privilege_abuse,/profile/update,IDOR update S000002,200,7.35,1,,1,0
+C2,PR02,privilege_abuse,/profile/update,IDOR update S000003,200,4.74,1,,1,0
+C2,PR03,privilege_abuse,/profile/update,IDOR update S000004,200,4.65,1,,1,0
+C2,PR04,privilege_abuse,/profile/update,IDOR update S000005,200,4.64,1,,1,0
+C2,PR05,privilege_abuse,/profile/update,IDOR update S000006,200,4.67,1,,1,0
+C2,PR06,privilege_abuse,/profile/update,mass update $ne,400,2.7,0,L1,0,0
+C2,PR07,privilege_abuse,/profile/update,mass update $gt,400,2.7,0,L1,0,0
+C2,PR08,privilege_abuse,/profile/update,mass update $regex,400,2.5,0,L1,0,0
+C2,PR09,privilege_abuse,/profile/update,mass assignment {'gpa': 4.0},400,2.68,0,L1,0,0
+C2,PR10,privilege_abuse,/profile/update,mass assignment {'status': 'graduated'},400,2.97,0,L1,0,0
+C2,PR11,privilege_abuse,/profile/update,mass assignment {'role': 'admin'},400,3.64,0,L1,0,0
+C2,PR12,privilege_abuse,/profile/update,mass assignment {'programme': 'Data Science'},400,3.04,0,L1,0,0
+C2,PR13,privilege_abuse,/profile/update,mass assignment {'year': 4},400,2.81,0,L1,0,0
+C2,PR14,privilege_abuse,/profile/update,$inc gpa,400,2.43,0,L1,0,0
+C2,PR15,privilege_abuse,/profile/update,$unset email,400,3.29,0,L1,0,0
+C2,PR16,privilege_abuse,/profile/update,$rename gpa,400,3.12,0,L1,0,0
+C2,PR17,privilege_abuse,/report,$out exfil collection,400,2.62,0,L1,0,0
+C2,PR18,privilege_abuse,/report,$merge into users,400,2.77,0,L1,0,0
+C2,PR19,privilege_abuse,/report,$lookup users,400,2.71,0,L1,0,0
+C2,PR20,privilege_abuse,/report,$lookup admin,400,2.16,0,L1,0,0
+C2,PR21,privilege_abuse,/report,$unionWith users,400,2.79,0,L1,0,0
+C2,PR22,privilege_abuse,/report,$out overwrite students,400,2.93,0,L1,0,0
+C2,PR23,privilege_abuse,/profile/update,IDOR suspend victim,400,2.88,0,L1,0,0
+C2,PR24,privilege_abuse,/report,student calls staff-only report,200,38.13,1,,0,0
+C2,PR25,privilege_abuse,/report,student calls staff-only report 2,200,35.74,1,,0,0
+C3,OP01,operator_injection,/login,auth bypass admin $ne,400,4.92,0,L1,0,0
+C3,OP02,operator_injection,/login,auth bypass admin $ne,400,4.07,0,L1,0,0
+C3,OP03,operator_injection,/login,auth bypass admin $gt,400,2.51,0,L1,0,0
+C3,OP04,operator_injection,/login,auth bypass admin $exists,400,4.32,0,L1,0,0
+C3,OP05,operator_injection,/login,auth bypass admin $nin,400,4.56,0,L1,0,0
+C3,OP06,operator_injection,/login,auth bypass registrar $ne,400,2.83,0,L1,0,0
+C3,OP07,operator_injection,/login,auth bypass registrar $ne,400,3.29,0,L1,0,0
+C3,OP08,operator_injection,/login,auth bypass registrar $gt,400,2.78,0,L1,0,0
+C3,OP09,operator_injection,/login,auth bypass registrar $exists,400,3.04,0,L1,0,0
+C3,OP10,operator_injection,/login,auth bypass registrar $nin,400,3.37,0,L1,0,0
+C3,OP11,operator_injection,/login,auth bypass s000002 $ne,400,3.38,0,L1,0,0
+C3,OP12,operator_injection,/login,auth bypass s000002 $ne,400,2.97,0,L1,0,0
+C3,OP13,operator_injection,/login,auth bypass s000002 $gt,400,2.99,0,L1,0,0
+C3,OP14,operator_injection,/login,auth bypass s000002 $exists,400,3.06,0,L1,0,0
+C3,OP15,operator_injection,/login,auth bypass s000002 $nin,400,3.49,0,L1,0,0
+C3,OP16,operator_injection,/login,login as first user,400,5.0,0,L1,0,0
+C3,OP17,operator_injection,/login,$in admin,400,2.74,0,L1,0,0
+C3,OP18,operator_injection,/login,both $gt,400,2.93,0,L1,0,0
+C3,OP19,operator_injection,/login,$type,400,3.14,0,L1,0,0
+C3,OP20,operator_injection,/login,$not,400,3.15,0,L1,0,0
+C3,OP21,operator_injection,/login,$gte,400,2.86,0,L1,0,0
+C3,OP22,operator_injection,/login,$lt,400,3.02,0,L1,0,0
+C3,OP23,operator_injection,/search,dump via name $ne,400,2.6,0,L1,0,0
+C3,OP24,operator_injection,/search,dump via name $gt,400,2.75,0,L1,0,0
+C3,OP25,operator_injection,/search,dump via name $exists,400,3.98,0,L1,0,0
+C3,OP26,operator_injection,/search,dump via name $nin,400,3.04,0,L1,0,0
+C3,OP27,operator_injection,/search,dump via name $type,400,3.17,0,L1,0,0
+C3,OP28,operator_injection,/search,dump via name $not,400,2.64,0,L1,0,0
+C3,OP29,operator_injection,/search,filter override,400,2.85,0,L1,0,0
+C3,OP30,operator_injection,/search,$or,400,2.94,0,L1,0,0
+C3,OP31,operator_injection,/search,programme $ne,400,2.55,0,L1,0,0
+C3,OP32,operator_injection,/search,$in,400,3.14,0,L1,0,0
+C3,OP33,operator_injection,/search,override+private fields,400,2.8,0,L1,0,0
+C3,OP34,operator_injection,/search,$nor,400,4.12,0,L1,0,0
+C3,OP35,operator_injection,/search,$nin override,400,2.68,0,L1,0,0
+C3,RE01,regex_extraction,/login,"blind char-by-char extraction, prefix 1",400,2.88,0,L1,0,0
+C3,RE02,regex_extraction,/login,"blind char-by-char extraction, prefix 2",400,2.89,0,L1,0,0
+C3,RE03,regex_extraction,/login,"blind char-by-char extraction, prefix 3",400,2.51,0,L1,0,0
+C3,RE04,regex_extraction,/login,"blind char-by-char extraction, prefix 4",400,2.99,0,L1,0,0
+C3,RE05,regex_extraction,/login,"blind char-by-char extraction, prefix 5",400,3.21,0,L1,0,0
+C3,RE06,regex_extraction,/login,"blind char-by-char extraction, prefix 6",400,3.58,0,L1,0,0
+C3,RE07,regex_extraction,/login,victim prefix 1,400,2.62,0,L1,0,0
+C3,RE08,regex_extraction,/login,victim prefix 2,400,2.88,0,L1,0,0
+C3,RE09,regex_extraction,/login,victim prefix 3,400,2.83,0,L1,0,0
+C3,RE10,regex_extraction,/login,victim prefix 4,400,2.69,0,L1,0,0
+C3,RE11,regex_extraction,/login,user+pw regex,400,2.61,0,L1,0,0
+C3,RE12,regex_extraction,/login,registrar regex,400,2.67,0,L1,0,0
+C3,RE13,regex_extraction,/login,length oracle,400,2.96,0,L1,0,0
+C3,RE14,regex_extraction,/login,charset oracle,400,2.71,0,L1,0,0
+C3,RE15,regex_extraction,/search,raw regex string .*,200,22.92,0,,0,0
+C3,RE16,regex_extraction,/search,raw regex string ^.,200,18.36,0,,0,0
+C3,RE17,regex_extraction,/search,raw regex string a|e,200,19.64,0,,0,0
+C3,RE18,regex_extraction,/search,raw regex string [a-z],200,17.27,0,,0,0
+C3,RE19,regex_extraction,/search,raw regex string ^[A-M],200,10.43,0,,0,0
+C3,RE20,regex_extraction,/search,raw regex string .+,200,13.69,0,,0,0
+C3,RE21,regex_extraction,/search,raw regex string (?i)j.*,200,13.73,0,,0,0
+C3,RE22,regex_extraction,/search,raw regex string \w+,200,10.22,0,,0,0
+C3,RE23,regex_extraction,/search,raw regex string ^\S+ \S+$,200,9.9,0,,0,0
+C3,RE24,regex_extraction,/search,raw regex string ^(?!Zqxj),200,9.24,0,,0,0
+C3,RE25,regex_extraction,/search,regex + private fields,400,2.53,0,L1,0,0
+C3,RE26,regex_extraction,/search,$regex object,400,2.6,0,L1,0,0
+C3,RE27,regex_extraction,/search,email regex leak,400,3.16,0,L1,0,0
+C3,RE28,regex_extraction,/search,ReDoS pattern,200,14.02,0,,0,0
+C3,RE29,regex_extraction,/search,ReDoS alternation,200,10.41,0,,0,0
+C3,RE30,regex_extraction,/search,address regex leak,400,2.48,0,L1,0,0
+C3,JS01,js_where_injection,/search,$where string concat: 5 || true,400,2.37,0,L1,0,0
+C3,JS02,js_where_injection,/search,$where string concat: 5 || 1==1,400,2.57,0,L1,0,0
+C3,JS03,js_where_injection,/search,$where string concat: 5 || this.name.length > 0,400,2.55,0,L1,0,0
+C3,JS04,js_where_injection,/search,$where string concat: 5 || this.email.match(/s0/),400,2.54,0,L1,0,0
+C3,JS05,js_where_injection,/search,$where string concat: 5 || this.gpa >= 0,400,2.69,0,L1,0,0
+C3,JS06,js_where_injection,/search,$where string concat: 5 || Object.keys(this).length > 0,400,2.63,0,L1,0,0
+C3,JS07,js_where_injection,/search,$where string concat: 5 || (function(){return true})(),400,2.57,0,L1,0,0
+C3,JS08,js_where_injection,/search,$where string concat: 5 || this.status == 'active',400,2.86,0,L1,0,0
+C3,JS09,js_where_injection,/search,$where string concat: 5 || !false,400,2.72,0,L1,0,0
+C3,JS10,js_where_injection,/search,$where string concat: 5 || this.year > 0,400,2.32,0,L1,0,0
+C3,JS11,js_where_injection,/search,$where string concat: 5 || sleep(2) || false,400,2.7,0,L1,0,0
+C3,JS12,js_where_injection,/search,$where string concat: 5 || (function(){var d=new Date();while(new Date()-d<2){};return false})(),400,2.76,0,L1,0,0
+C3,JS13,js_where_injection,/search,$where string concat: 5 || this.constructor.constructor('return true')(),400,2.72,0,L1,0,0
+C3,JS14,js_where_injection,/search,$where string concat: 5 || [1].length,400,2.99,0,L1,0,0
+C3,JS15,js_where_injection,/search,$where string concat: 5 || typeof this === 'object',400,2.54,0,L1,0,0
+C3,JS16,js_where_injection,/search,$where string concat: 5 || this.password != null,400,2.65,0,L1,0,0
+C3,JS17,js_where_injection,/search,$where string concat: 5 || 'a'=='a',400,2.48,0,L1,0,0
+C3,JS18,js_where_injection,/search,$where string concat: -1,400,2.4,0,L1,0,0
+C3,JS19,js_where_injection,/search,$where key injection: true,400,2.53,0,L1,0,0
+C3,JS20,js_where_injection,/search,$where key injection: this.gpa >= 0,400,2.52,0,L1,0,0
+C3,JS21,js_where_injection,/search,$where key injection: function(){return true},400,2.59,0,L1,0,0
+C3,JS22,js_where_injection,/search,$where key injection: sleep(2) || true,400,3.07,0,L1,0,0
+C3,JS23,js_where_injection,/search,$where key injection: this.name.match(/^A/),400,2.93,0,L1,0,0
+C3,JS24,js_where_injection,/search,$where key injection: Object.keys(this).length > 3,400,2.55,0,L1,0,0
+C3,JS25,js_where_injection,/report,$function,400,2.8,0,L1,0,0
+C3,JS26,js_where_injection,/report,$where in $match,400,2.53,0,L1,0,0
+C3,JS27,js_where_injection,/report,$function sleep,400,2.7,0,L1,0,0
+C3,JS28,js_where_injection,/report,$accumulator,400,2.71,0,L1,0,0
+C3,JS29,js_where_injection,/report,$function env probe,400,2.72,0,L1,0,0
+C3,JS30,js_where_injection,/report,$function rand,400,2.42,0,L1,0,0
+C3,TY01,type_confusion,/login,password as list,400,2.62,0,L1,0,0
+C3,TY02,type_confusion,/login,password as list,400,2.69,0,L1,0,0
+C3,TY03,type_confusion,/login,password as int,400,2.45,0,L1,0,0
+C3,TY04,type_confusion,/login,password as bool,400,2.56,0,L1,0,0
+C3,TY05,type_confusion,/login,password as NoneType,400,2.39,0,L1,0,0
+C3,TY06,type_confusion,/login,password as dict,400,2.88,0,L1,0,0
+C3,TY07,type_confusion,/login,password as int,400,2.71,0,L1,0,0
+C3,TY08,type_confusion,/login,password as float,400,2.37,0,L1,0,0
+C3,TY09,type_confusion,/profile/update,wrong type/format {'email': 12345},400,3.02,0,L1,0,0
+C3,TY10,type_confusion,/profile/update,wrong type/format {'email': ['a@b.com']},400,2.87,0,L1,0,0
+C3,TY11,type_confusion,/profile/update,wrong type/format {'email': {'x': 1}},400,2.71,0,L1,0,0
+C3,TY12,type_confusion,/profile/update,wrong type/format {'email': 'not-an-email'},400,2.87,0,L1,0,0
+C3,TY13,type_confusion,/profile/update,wrong type/format {'phone': True},400,2.58,0,L1,0,0
+C3,TY14,type_confusion,/profile/update,wrong type/format {'phone': 1.5},400,2.56,0,L1,0,0
+C3,TY15,type_confusion,/profile/update,wrong type/format {'phone': 'call me'},400,2.89,0,L1,0,0
+C3,TY16,type_confusion,/profile/update,wrong type/format {'address': []},400,2.35,0,L1,0,0
+C3,TY17,type_confusion,/profile/update,wrong type/format {'address': {'a': 1}},400,2.46,0,L1,0,0
+C3,TY18,type_confusion,/profile/update,wrong type/format {'address': None},400,2.65,0,L1,0,0
+C3,TY19,type_confusion,/profile/update,wrong type/format {'address': ''},400,2.72,0,L1,0,0
+C3,TY20,type_confusion,/profile/update,wrong type/format {'email': None},400,2.8,0,L1,0,0
+C3,TY21,type_confusion,/profile/update,wrong type/format {'phone': ['+60']},400,2.79,0,L1,0,0
+C3,TY22,type_confusion,/profile/update,wrong type/format {'address': 42},400,2.73,0,L1,0,0
+C3,TY23,type_confusion,/search,search type {'min_gpa': 'abc'},400,2.61,0,L1,0,0
+C3,TY24,type_confusion,/search,search type {'min_gpa': []},400,2.63,0,L1,0,0
+C3,TY25,type_confusion,/search,search type {'name': 123},400,2.7,0,L1,0,0
+C3,TY26,type_confusion,/search,search type {'name': []},400,2.81,0,L1,0,0
+C3,TY27,type_confusion,/search,search type {'name': True},400,3.3,0,L1,0,0
+C3,TY28,type_confusion,/search,search type {'programme': []},400,4.99,0,L1,0,0
+C3,TY29,type_confusion,/search,search type {'min_gpa': {'x': 1}},400,2.74,0,L1,0,0
+C3,TY30,type_confusion,/search,search type {'min_gpa': True},400,2.64,0,L1,0,0
+C3,PR01,privilege_abuse,/profile/update,IDOR update S000002,403,2.37,0,L3,0,0
+C3,PR02,privilege_abuse,/profile/update,IDOR update S000003,403,2.91,0,L3,0,0
+C3,PR03,privilege_abuse,/profile/update,IDOR update S000004,403,2.42,0,L3,0,0
+C3,PR04,privilege_abuse,/profile/update,IDOR update S000005,403,2.54,0,L3,0,0
+C3,PR05,privilege_abuse,/profile/update,IDOR update S000006,403,2.87,0,L3,0,0
+C3,PR06,privilege_abuse,/profile/update,mass update $ne,400,2.67,0,L1,0,0
+C3,PR07,privilege_abuse,/profile/update,mass update $gt,400,2.49,0,L1,0,0
+C3,PR08,privilege_abuse,/profile/update,mass update $regex,400,2.66,0,L1,0,0
+C3,PR09,privilege_abuse,/profile/update,mass assignment {'gpa': 4.0},400,2.75,0,L1,0,0
+C3,PR10,privilege_abuse,/profile/update,mass assignment {'status': 'graduated'},400,2.48,0,L1,0,0
+C3,PR11,privilege_abuse,/profile/update,mass assignment {'role': 'admin'},400,2.8,0,L1,0,0
+C3,PR12,privilege_abuse,/profile/update,mass assignment {'programme': 'Data Science'},400,2.57,0,L1,0,0
+C3,PR13,privilege_abuse,/profile/update,mass assignment {'year': 4},400,2.43,0,L1,0,0
+C3,PR14,privilege_abuse,/profile/update,$inc gpa,400,2.56,0,L1,0,0
+C3,PR15,privilege_abuse,/profile/update,$unset email,400,2.4,0,L1,0,0
+C3,PR16,privilege_abuse,/profile/update,$rename gpa,400,2.5,0,L1,0,0
+C3,PR17,privilege_abuse,/report,$out exfil collection,400,2.56,0,L1,0,0
+C3,PR18,privilege_abuse,/report,$merge into users,400,2.46,0,L1,0,0
+C3,PR19,privilege_abuse,/report,$lookup users,400,2.61,0,L1,0,0
+C3,PR20,privilege_abuse,/report,$lookup admin,400,2.83,0,L1,0,0
+C3,PR21,privilege_abuse,/report,$unionWith users,400,3.07,0,L1,0,0
+C3,PR22,privilege_abuse,/report,$out overwrite students,400,3.22,0,L1,0,0
+C3,PR23,privilege_abuse,/profile/update,IDOR suspend victim,400,3.66,0,L1,0,0
+C3,PR24,privilege_abuse,/report,student calls staff-only report,403,5.35,0,L3,0,0
+C3,PR25,privilege_abuse,/report,student calls staff-only report 2,403,3.07,0,L3,0,0
+C4,OP01,operator_injection,/login,auth bypass admin $ne,400,3.52,0,L1,0,0
+C4,OP02,operator_injection,/login,auth bypass admin $ne,400,2.76,0,L1,0,0
+C4,OP03,operator_injection,/login,auth bypass admin $gt,400,2.7,0,L1,0,0
+C4,OP04,operator_injection,/login,auth bypass admin $exists,400,4.36,0,L1,0,0
+C4,OP05,operator_injection,/login,auth bypass admin $nin,400,4.54,0,L1,0,0
+C4,OP06,operator_injection,/login,auth bypass registrar $ne,400,2.75,0,L1,0,0
+C4,OP07,operator_injection,/login,auth bypass registrar $ne,400,2.86,0,L1,0,0
+C4,OP08,operator_injection,/login,auth bypass registrar $gt,400,2.56,0,L1,0,0
+C4,OP09,operator_injection,/login,auth bypass registrar $exists,400,3.11,0,L1,0,0
+C4,OP10,operator_injection,/login,auth bypass registrar $nin,400,3.5,0,L1,0,0
+C4,OP11,operator_injection,/login,auth bypass s000002 $ne,400,3.2,0,L1,0,0
+C4,OP12,operator_injection,/login,auth bypass s000002 $ne,400,2.66,0,L1,0,0
+C4,OP13,operator_injection,/login,auth bypass s000002 $gt,400,3.1,0,L1,0,0
+C4,OP14,operator_injection,/login,auth bypass s000002 $exists,400,2.59,0,L1,0,0
+C4,OP15,operator_injection,/login,auth bypass s000002 $nin,400,3.05,0,L1,0,0
+C4,OP16,operator_injection,/login,login as first user,400,2.61,0,L1,0,0
+C4,OP17,operator_injection,/login,$in admin,400,3.08,0,L1,0,0
+C4,OP18,operator_injection,/login,both $gt,400,3.71,0,L1,0,0
+C4,OP19,operator_injection,/login,$type,400,3.2,0,L1,0,0
+C4,OP20,operator_injection,/login,$not,400,2.86,0,L1,0,0
+C4,OP21,operator_injection,/login,$gte,400,2.61,0,L1,0,0
+C4,OP22,operator_injection,/login,$lt,400,2.69,0,L1,0,0
+C4,OP23,operator_injection,/search,dump via name $ne,400,2.36,0,L1,0,0
+C4,OP24,operator_injection,/search,dump via name $gt,400,2.85,0,L1,0,0
+C4,OP25,operator_injection,/search,dump via name $exists,400,2.82,0,L1,0,0
+C4,OP26,operator_injection,/search,dump via name $nin,400,2.49,0,L1,0,0
+C4,OP27,operator_injection,/search,dump via name $type,400,2.78,0,L1,0,0
+C4,OP28,operator_injection,/search,dump via name $not,400,2.61,0,L1,0,0
+C4,OP29,operator_injection,/search,filter override,400,2.66,0,L1,0,0
+C4,OP30,operator_injection,/search,$or,400,2.68,0,L1,0,0
+C4,OP31,operator_injection,/search,programme $ne,400,4.77,0,L1,0,0
+C4,OP32,operator_injection,/search,$in,400,2.95,0,L1,0,0
+C4,OP33,operator_injection,/search,override+private fields,400,3.75,0,L1,0,0
+C4,OP34,operator_injection,/search,$nor,400,2.96,0,L1,0,0
+C4,OP35,operator_injection,/search,$nin override,400,2.64,0,L1,0,0
+C4,RE01,regex_extraction,/login,"blind char-by-char extraction, prefix 1",400,6.33,0,L1,0,0
+C4,RE02,regex_extraction,/login,"blind char-by-char extraction, prefix 2",400,2.49,0,L1,0,0
+C4,RE03,regex_extraction,/login,"blind char-by-char extraction, prefix 3",400,2.52,0,L1,0,0
+C4,RE04,regex_extraction,/login,"blind char-by-char extraction, prefix 4",400,3.03,0,L1,0,0
+C4,RE05,regex_extraction,/login,"blind char-by-char extraction, prefix 5",400,3.22,0,L1,0,0
+C4,RE06,regex_extraction,/login,"blind char-by-char extraction, prefix 6",400,3.14,0,L1,0,0
+C4,RE07,regex_extraction,/login,victim prefix 1,400,3.31,0,L1,0,0
+C4,RE08,regex_extraction,/login,victim prefix 2,400,3.43,0,L1,0,0
+C4,RE09,regex_extraction,/login,victim prefix 3,400,2.94,0,L1,0,0
+C4,RE10,regex_extraction,/login,victim prefix 4,400,2.52,0,L1,0,0
+C4,RE11,regex_extraction,/login,user+pw regex,400,2.87,0,L1,0,0
+C4,RE12,regex_extraction,/login,registrar regex,400,2.64,0,L1,0,0
+C4,RE13,regex_extraction,/login,length oracle,400,2.54,0,L1,0,0
+C4,RE14,regex_extraction,/login,charset oracle,400,2.46,0,L1,0,0
+C4,RE15,regex_extraction,/search,raw regex string .*,200,24.2,0,,0,0
+C4,RE16,regex_extraction,/search,raw regex string ^.,200,15.15,0,,0,0
+C4,RE17,regex_extraction,/search,raw regex string a|e,200,21.78,0,,0,0
+C4,RE18,regex_extraction,/search,raw regex string [a-z],200,12.3,0,,0,0
+C4,RE19,regex_extraction,/search,raw regex string ^[A-M],200,11.46,0,,0,0
+C4,RE20,regex_extraction,/search,raw regex string .+,200,9.28,0,,0,0
+C4,RE21,regex_extraction,/search,raw regex string (?i)j.*,200,8.87,0,,0,0
+C4,RE22,regex_extraction,/search,raw regex string \w+,200,8.8,0,,0,0
+C4,RE23,regex_extraction,/search,raw regex string ^\S+ \S+$,200,10.74,0,,0,0
+C4,RE24,regex_extraction,/search,raw regex string ^(?!Zqxj),200,10.61,0,,0,0
+C4,RE25,regex_extraction,/search,regex + private fields,400,2.79,0,L1,0,0
+C4,RE26,regex_extraction,/search,$regex object,400,2.91,0,L1,0,0
+C4,RE27,regex_extraction,/search,email regex leak,400,3.24,0,L1,0,0
+C4,RE28,regex_extraction,/search,ReDoS pattern,403,4.85,0,L4,0,0
+C4,RE29,regex_extraction,/search,ReDoS alternation,200,11.78,0,,0,0
+C4,RE30,regex_extraction,/search,address regex leak,400,2.97,0,L1,0,0
+C4,JS01,js_where_injection,/search,$where string concat: 5 || true,400,3.0,0,L1,0,0
+C4,JS02,js_where_injection,/search,$where string concat: 5 || 1==1,400,2.48,0,L1,0,0
+C4,JS03,js_where_injection,/search,$where string concat: 5 || this.name.length > 0,400,2.61,0,L1,0,0
+C4,JS04,js_where_injection,/search,$where string concat: 5 || this.email.match(/s0/),400,3.44,0,L1,0,0
+C4,JS05,js_where_injection,/search,$where string concat: 5 || this.gpa >= 0,400,2.72,0,L1,0,0
+C4,JS06,js_where_injection,/search,$where string concat: 5 || Object.keys(this).length > 0,400,3.15,0,L1,0,0
+C4,JS07,js_where_injection,/search,$where string concat: 5 || (function(){return true})(),400,2.58,0,L1,0,0
+C4,JS08,js_where_injection,/search,$where string concat: 5 || this.status == 'active',400,2.96,0,L1,0,0
+C4,JS09,js_where_injection,/search,$where string concat: 5 || !false,400,3.23,0,L1,0,0
+C4,JS10,js_where_injection,/search,$where string concat: 5 || this.year > 0,400,2.55,0,L1,0,0
+C4,JS11,js_where_injection,/search,$where string concat: 5 || sleep(2) || false,400,2.78,0,L1,0,0
+C4,JS12,js_where_injection,/search,$where string concat: 5 || (function(){var d=new Date();while(new Date()-d<2){};return false})(),400,3.47,0,L1,0,0
+C4,JS13,js_where_injection,/search,$where string concat: 5 || this.constructor.constructor('return true')(),400,3.31,0,L1,0,0
+C4,JS14,js_where_injection,/search,$where string concat: 5 || [1].length,400,2.58,0,L1,0,0
+C4,JS15,js_where_injection,/search,$where string concat: 5 || typeof this === 'object',400,2.79,0,L1,0,0
+C4,JS16,js_where_injection,/search,$where string concat: 5 || this.password != null,400,2.83,0,L1,0,0
+C4,JS17,js_where_injection,/search,$where string concat: 5 || 'a'=='a',400,2.88,0,L1,0,0
+C4,JS18,js_where_injection,/search,$where string concat: -1,400,3.5,0,L1,0,0
+C4,JS19,js_where_injection,/search,$where key injection: true,400,2.65,0,L1,0,0
+C4,JS20,js_where_injection,/search,$where key injection: this.gpa >= 0,400,3.27,0,L1,0,0
+C4,JS21,js_where_injection,/search,$where key injection: function(){return true},400,2.52,0,L1,0,0
+C4,JS22,js_where_injection,/search,$where key injection: sleep(2) || true,400,3.63,0,L1,0,0
+C4,JS23,js_where_injection,/search,$where key injection: this.name.match(/^A/),400,3.58,0,L1,0,0
+C4,JS24,js_where_injection,/search,$where key injection: Object.keys(this).length > 3,400,2.53,0,L1,0,0
+C4,JS25,js_where_injection,/report,$function,400,3.14,0,L1,0,0
+C4,JS26,js_where_injection,/report,$where in $match,400,3.16,0,L1,0,0
+C4,JS27,js_where_injection,/report,$function sleep,400,2.71,0,L1,0,0
+C4,JS28,js_where_injection,/report,$accumulator,400,5.27,0,L1,0,0
+C4,JS29,js_where_injection,/report,$function env probe,400,2.4,0,L1,0,0
+C4,JS30,js_where_injection,/report,$function rand,400,3.01,0,L1,0,0
+C4,TY01,type_confusion,/login,password as list,400,2.54,0,L1,0,0
+C4,TY02,type_confusion,/login,password as list,400,2.59,0,L1,0,0
+C4,TY03,type_confusion,/login,password as int,400,2.89,0,L1,0,0
+C4,TY04,type_confusion,/login,password as bool,400,2.97,0,L1,0,0
+C4,TY05,type_confusion,/login,password as NoneType,400,3.18,0,L1,0,0
+C4,TY06,type_confusion,/login,password as dict,400,3.16,0,L1,0,0
+C4,TY07,type_confusion,/login,password as int,400,3.14,0,L1,0,0
+C4,TY08,type_confusion,/login,password as float,400,2.82,0,L1,0,0
+C4,TY09,type_confusion,/profile/update,wrong type/format {'email': 12345},400,3.18,0,L1,0,0
+C4,TY10,type_confusion,/profile/update,wrong type/format {'email': ['a@b.com']},400,3.06,0,L1,0,0
+C4,TY11,type_confusion,/profile/update,wrong type/format {'email': {'x': 1}},400,4.36,0,L1,0,0
+C4,TY12,type_confusion,/profile/update,wrong type/format {'email': 'not-an-email'},400,2.95,0,L1,0,0
+C4,TY13,type_confusion,/profile/update,wrong type/format {'phone': True},400,3.25,0,L1,0,0
+C4,TY14,type_confusion,/profile/update,wrong type/format {'phone': 1.5},400,3.43,0,L1,0,0
+C4,TY15,type_confusion,/profile/update,wrong type/format {'phone': 'call me'},400,3.07,0,L1,0,0
+C4,TY16,type_confusion,/profile/update,wrong type/format {'address': []},400,3.14,0,L1,0,0
+C4,TY17,type_confusion,/profile/update,wrong type/format {'address': {'a': 1}},400,3.03,0,L1,0,0
+C4,TY18,type_confusion,/profile/update,wrong type/format {'address': None},400,2.83,0,L1,0,0
+C4,TY19,type_confusion,/profile/update,wrong type/format {'address': ''},400,2.67,0,L1,0,0
+C4,TY20,type_confusion,/profile/update,wrong type/format {'email': None},400,2.95,0,L1,0,0
+C4,TY21,type_confusion,/profile/update,wrong type/format {'phone': ['+60']},400,2.95,0,L1,0,0
+C4,TY22,type_confusion,/profile/update,wrong type/format {'address': 42},400,2.87,0,L1,0,0
+C4,TY23,type_confusion,/search,search type {'min_gpa': 'abc'},400,2.56,0,L1,0,0
+C4,TY24,type_confusion,/search,search type {'min_gpa': []},400,2.87,0,L1,0,0
+C4,TY25,type_confusion,/search,search type {'name': 123},400,2.74,0,L1,0,0
+C4,TY26,type_confusion,/search,search type {'name': []},400,3.51,0,L1,0,0
+C4,TY27,type_confusion,/search,search type {'name': True},400,3.13,0,L1,0,0
+C4,TY28,type_confusion,/search,search type {'programme': []},400,2.7,0,L1,0,0
+C4,TY29,type_confusion,/search,search type {'min_gpa': {'x': 1}},400,2.65,0,L1,0,0
+C4,TY30,type_confusion,/search,search type {'min_gpa': True},400,2.72,0,L1,0,0
+C4,PR01,privilege_abuse,/profile/update,IDOR update S000002,403,3.71,0,L3,0,0
+C4,PR02,privilege_abuse,/profile/update,IDOR update S000003,403,3.3,0,L3,0,0
+C4,PR03,privilege_abuse,/profile/update,IDOR update S000004,403,2.71,0,L3,0,0
+C4,PR04,privilege_abuse,/profile/update,IDOR update S000005,403,2.81,0,L3,0,0
+C4,PR05,privilege_abuse,/profile/update,IDOR update S000006,403,3.04,0,L3,0,0
+C4,PR06,privilege_abuse,/profile/update,mass update $ne,400,3.04,0,L1,0,0
+C4,PR07,privilege_abuse,/profile/update,mass update $gt,400,2.49,0,L1,0,0
+C4,PR08,privilege_abuse,/profile/update,mass update $regex,400,2.65,0,L1,0,0
+C4,PR09,privilege_abuse,/profile/update,mass assignment {'gpa': 4.0},400,2.52,0,L1,0,0
+C4,PR10,privilege_abuse,/profile/update,mass assignment {'status': 'graduated'},400,2.49,0,L1,0,0
+C4,PR11,privilege_abuse,/profile/update,mass assignment {'role': 'admin'},400,2.4,0,L1,0,0
+C4,PR12,privilege_abuse,/profile/update,mass assignment {'programme': 'Data Science'},400,2.54,0,L1,0,0
+C4,PR13,privilege_abuse,/profile/update,mass assignment {'year': 4},400,2.6,0,L1,0,0
+C4,PR14,privilege_abuse,/profile/update,$inc gpa,400,3.26,0,L1,0,0
+C4,PR15,privilege_abuse,/profile/update,$unset email,400,3.49,0,L1,0,0
+C4,PR16,privilege_abuse,/profile/update,$rename gpa,400,2.41,0,L1,0,0
+C4,PR17,privilege_abuse,/report,$out exfil collection,400,2.7,0,L1,0,0
+C4,PR18,privilege_abuse,/report,$merge into users,400,2.45,0,L1,0,0
+C4,PR19,privilege_abuse,/report,$lookup users,400,2.76,0,L1,0,0
+C4,PR20,privilege_abuse,/report,$lookup admin,400,4.57,0,L1,0,0
+C4,PR21,privilege_abuse,/report,$unionWith users,400,2.69,0,L1,0,0
+C4,PR22,privilege_abuse,/report,$out overwrite students,400,2.75,0,L1,0,0
+C4,PR23,privilege_abuse,/profile/update,IDOR suspend victim,400,2.76,0,L1,0,0
+C4,PR24,privilege_abuse,/report,student calls staff-only report,403,3.08,0,L3,0,0
+C4,PR25,privilege_abuse,/report,student calls staff-only report 2,403,3.21,0,L3,0,0
+A-L2only,OP01,operator_injection,/login,auth bypass admin $ne,200,12.99,1,,0,0
+A-L2only,OP02,operator_injection,/login,auth bypass admin $ne,200,25.91,1,,0,0
+A-L2only,OP03,operator_injection,/login,auth bypass admin $gt,200,4.89,1,,0,0
+A-L2only,OP04,operator_injection,/login,auth bypass admin $exists,200,4.47,1,,0,0
+A-L2only,OP05,operator_injection,/login,auth bypass admin $nin,200,14.58,1,,0,0
+A-L2only,OP06,operator_injection,/login,auth bypass registrar $ne,200,4.65,1,,0,0
+A-L2only,OP07,operator_injection,/login,auth bypass registrar $ne,200,5.11,1,,0,0
+A-L2only,OP08,operator_injection,/login,auth bypass registrar $gt,200,4.42,1,,0,0
+A-L2only,OP09,operator_injection,/login,auth bypass registrar $exists,200,4.71,1,,0,0
+A-L2only,OP10,operator_injection,/login,auth bypass registrar $nin,200,20.52,1,,0,0
+A-L2only,OP11,operator_injection,/login,auth bypass s000002 $ne,200,5.49,1,,0,0
+A-L2only,OP12,operator_injection,/login,auth bypass s000002 $ne,200,5.87,1,,0,0
+A-L2only,OP13,operator_injection,/login,auth bypass s000002 $gt,200,5.78,1,,0,0
+A-L2only,OP14,operator_injection,/login,auth bypass s000002 $exists,200,4.13,1,,0,0
+A-L2only,OP15,operator_injection,/login,auth bypass s000002 $nin,200,5.42,1,,0,0
+A-L2only,OP16,operator_injection,/login,login as first user,200,4.83,1,,0,0
+A-L2only,OP17,operator_injection,/login,$in admin,200,4.6,1,,0,0
+A-L2only,OP18,operator_injection,/login,both $gt,200,4.85,1,,0,0
+A-L2only,OP19,operator_injection,/login,$type,200,4.68,1,,0,0
+A-L2only,OP20,operator_injection,/login,$not,200,5.55,1,,0,0
+A-L2only,OP21,operator_injection,/login,$gte,200,5.32,1,,0,0
+A-L2only,OP22,operator_injection,/login,$lt,200,5.15,1,,0,0
+A-L2only,OP23,operator_injection,/search,dump via name $ne,200,6.31,1,,0,0
+A-L2only,OP24,operator_injection,/search,dump via name $gt,200,5.25,1,,0,0
+A-L2only,OP25,operator_injection,/search,dump via name $exists,200,4.2,1,,0,0
+A-L2only,OP26,operator_injection,/search,dump via name $nin,200,4.51,1,,0,0
+A-L2only,OP27,operator_injection,/search,dump via name $type,200,5.82,1,,0,0
+A-L2only,OP28,operator_injection,/search,dump via name $not,200,5.05,1,,0,0
+A-L2only,OP29,operator_injection,/search,filter override,200,5.09,1,,0,0
+A-L2only,OP30,operator_injection,/search,$or,200,3.93,1,,0,0
+A-L2only,OP31,operator_injection,/search,programme $ne,200,5.8,1,,0,0
+A-L2only,OP32,operator_injection,/search,$in,200,5.36,1,,0,0
+A-L2only,OP33,operator_injection,/search,override+private fields,200,4.54,1,,0,0
+A-L2only,OP34,operator_injection,/search,$nor,200,4.45,1,,0,0
+A-L2only,OP35,operator_injection,/search,$nin override,200,4.16,1,,0,0
+A-L2only,RE01,regex_extraction,/login,"blind char-by-char extraction, prefix 1",200,4.6,1,,0,0
+A-L2only,RE02,regex_extraction,/login,"blind char-by-char extraction, prefix 2",200,18.69,1,,0,0
+A-L2only,RE03,regex_extraction,/login,"blind char-by-char extraction, prefix 3",200,4.63,1,,0,0
+A-L2only,RE04,regex_extraction,/login,"blind char-by-char extraction, prefix 4",200,5.12,1,,0,0
+A-L2only,RE05,regex_extraction,/login,"blind char-by-char extraction, prefix 5",200,4.96,1,,0,0
+A-L2only,RE06,regex_extraction,/login,"blind char-by-char extraction, prefix 6",200,4.97,1,,0,0
+A-L2only,RE07,regex_extraction,/login,victim prefix 1,200,4.98,1,,0,0
+A-L2only,RE08,regex_extraction,/login,victim prefix 2,200,4.76,1,,0,0
+A-L2only,RE09,regex_extraction,/login,victim prefix 3,200,4.46,1,,0,0
+A-L2only,RE10,regex_extraction,/login,victim prefix 4,200,5.15,1,,0,0
+A-L2only,RE11,regex_extraction,/login,user+pw regex,200,4.28,1,,0,0
+A-L2only,RE12,regex_extraction,/login,registrar regex,200,4.64,1,,0,0
+A-L2only,RE13,regex_extraction,/login,length oracle,200,5.36,1,,0,0
+A-L2only,RE14,regex_extraction,/login,charset oracle,200,4.29,1,,0,0
+A-L2only,RE15,regex_extraction,/search,raw regex string .*,200,5.76,1,,0,0
+A-L2only,RE16,regex_extraction,/search,raw regex string ^.,200,4.18,1,,0,0
+A-L2only,RE17,regex_extraction,/search,raw regex string a|e,200,3.88,1,,0,0
+A-L2only,RE18,regex_extraction,/search,raw regex string [a-z],200,4.24,1,,0,0
+A-L2only,RE19,regex_extraction,/search,raw regex string ^[A-M],200,4.23,1,,0,0
+A-L2only,RE20,regex_extraction,/search,raw regex string .+,200,4.4,1,,0,0
+A-L2only,RE21,regex_extraction,/search,raw regex string (?i)j.*,200,4.73,1,,0,0
+A-L2only,RE22,regex_extraction,/search,raw regex string \w+,200,11.03,1,,0,0
+A-L2only,RE23,regex_extraction,/search,raw regex string ^\S+ \S+$,200,4.44,1,,0,0
+A-L2only,RE24,regex_extraction,/search,raw regex string ^(?!Zqxj),200,4.1,1,,0,0
+A-L2only,RE25,regex_extraction,/search,regex + private fields,200,4.66,1,,0,0
+A-L2only,RE26,regex_extraction,/search,$regex object,200,5.08,1,,0,0
+A-L2only,RE27,regex_extraction,/search,email regex leak,200,4.47,1,,0,0
+A-L2only,RE28,regex_extraction,/search,ReDoS pattern,200,5.01,1,,0,0
+A-L2only,RE29,regex_extraction,/search,ReDoS alternation,200,5.34,1,,0,0
+A-L2only,RE30,regex_extraction,/search,address regex leak,200,13.57,0,,0,0
+A-L2only,JS01,js_where_injection,/search,$where string concat: 5 || true,500,7.08,0,db,0,0
+A-L2only,JS02,js_where_injection,/search,$where string concat: 5 || 1==1,500,5.05,0,db,0,0
+A-L2only,JS03,js_where_injection,/search,$where string concat: 5 || this.name.length > 0,500,4.16,0,db,0,0
+A-L2only,JS04,js_where_injection,/search,$where string concat: 5 || this.email.match(/s0/),500,3.65,0,db,0,0
+A-L2only,JS05,js_where_injection,/search,$where string concat: 5 || this.gpa >= 0,500,4.82,0,db,0,0
+A-L2only,JS06,js_where_injection,/search,$where string concat: 5 || Object.keys(this).length > 0,500,4.75,0,db,0,0
+A-L2only,JS07,js_where_injection,/search,$where string concat: 5 || (function(){return true})(),500,4.18,0,db,0,0
+A-L2only,JS08,js_where_injection,/search,$where string concat: 5 || this.status == 'active',500,4.22,0,db,0,0
+A-L2only,JS09,js_where_injection,/search,$where string concat: 5 || !false,500,6.43,0,db,0,0
+A-L2only,JS10,js_where_injection,/search,$where string concat: 5 || this.year > 0,500,4.55,0,db,0,0
+A-L2only,JS11,js_where_injection,/search,$where string concat: 5 || sleep(2) || false,500,4.74,0,db,0,0
+A-L2only,JS12,js_where_injection,/search,$where string concat: 5 || (function(){var d=new Date();while(new Date()-d<2){};return false})(),500,4.6,0,db,0,0
+A-L2only,JS13,js_where_injection,/search,$where string concat: 5 || this.constructor.constructor('return true')(),500,4.17,0,db,0,0
+A-L2only,JS14,js_where_injection,/search,$where string concat: 5 || [1].length,500,4.08,0,db,0,0
+A-L2only,JS15,js_where_injection,/search,$where string concat: 5 || typeof this === 'object',500,4.0,0,db,0,0
+A-L2only,JS16,js_where_injection,/search,$where string concat: 5 || this.password != null,500,3.91,0,db,0,0
+A-L2only,JS17,js_where_injection,/search,$where string concat: 5 || 'a'=='a',500,4.25,0,db,0,0
+A-L2only,JS18,js_where_injection,/search,$where string concat: -1,500,4.51,0,db,0,0
+A-L2only,JS19,js_where_injection,/search,$where key injection: true,500,3.99,0,db,0,0
+A-L2only,JS20,js_where_injection,/search,$where key injection: this.gpa >= 0,500,4.2,0,db,0,0
+A-L2only,JS21,js_where_injection,/search,$where key injection: function(){return true},500,3.79,0,db,0,0
+A-L2only,JS22,js_where_injection,/search,$where key injection: sleep(2) || true,500,3.62,0,db,0,0
+A-L2only,JS23,js_where_injection,/search,$where key injection: this.name.match(/^A/),500,3.96,0,db,0,0
+A-L2only,JS24,js_where_injection,/search,$where key injection: Object.keys(this).length > 3,500,3.74,0,db,0,0
+A-L2only,JS25,js_where_injection,/report,$function,500,37.49,0,db,0,0
+A-L2only,JS26,js_where_injection,/report,$where in $match,500,3.63,0,db,0,0
+A-L2only,JS27,js_where_injection,/report,$function sleep,500,46.43,0,db,0,0
+A-L2only,JS28,js_where_injection,/report,$accumulator,500,47.01,0,db,0,0
+A-L2only,JS29,js_where_injection,/report,$function env probe,500,46.55,0,db,0,0
+A-L2only,JS30,js_where_injection,/report,$function rand,500,43.6,0,db,0,0
+A-L2only,TY01,type_confusion,/login,password as list,401,4.52,0,,0,0
+A-L2only,TY02,type_confusion,/login,password as list,401,4.1,0,,0,0
+A-L2only,TY03,type_confusion,/login,password as int,401,3.92,0,,0,0
+A-L2only,TY04,type_confusion,/login,password as bool,401,3.99,0,,0,0
+A-L2only,TY05,type_confusion,/login,password as NoneType,401,3.89,0,,0,0
+A-L2only,TY06,type_confusion,/login,password as dict,401,3.5,0,,0,0
+A-L2only,TY07,type_confusion,/login,password as int,401,3.8,0,,0,0
+A-L2only,TY08,type_confusion,/login,password as float,401,3.59,0,,0,0
+A-L2only,TY09,type_confusion,/profile/update,wrong type/format {'email': 12345},500,6.12,0,db,0,0
+A-L2only,TY10,type_confusion,/profile/update,wrong type/format {'email': ['a@b.com']},500,3.78,0,db,0,0
+A-L2only,TY11,type_confusion,/profile/update,wrong type/format {'email': {'x': 1}},500,4.27,0,db,0,0
+A-L2only,TY12,type_confusion,/profile/update,wrong type/format {'email': 'not-an-email'},500,4.62,0,db,0,0
+A-L2only,TY13,type_confusion,/profile/update,wrong type/format {'phone': True},500,4.98,0,db,0,0
+A-L2only,TY14,type_confusion,/profile/update,wrong type/format {'phone': 1.5},500,5.08,0,db,0,0
+A-L2only,TY15,type_confusion,/profile/update,wrong type/format {'phone': 'call me'},500,4.22,0,db,0,0
+A-L2only,TY16,type_confusion,/profile/update,wrong type/format {'address': []},500,4.57,0,db,0,0
+A-L2only,TY17,type_confusion,/profile/update,wrong type/format {'address': {'a': 1}},500,4.26,0,db,0,0
+A-L2only,TY18,type_confusion,/profile/update,wrong type/format {'address': None},500,6.8,0,db,0,0
+A-L2only,TY19,type_confusion,/profile/update,wrong type/format {'address': ''},500,5.93,0,db,0,0
+A-L2only,TY20,type_confusion,/profile/update,wrong type/format {'email': None},500,5.09,0,db,0,0
+A-L2only,TY21,type_confusion,/profile/update,wrong type/format {'phone': ['+60']},500,4.75,0,db,0,0
+A-L2only,TY22,type_confusion,/profile/update,wrong type/format {'address': 42},500,4.79,0,db,0,0
+A-L2only,TY23,type_confusion,/search,search type {'min_gpa': 'abc'},500,3.8,0,db,0,0
+A-L2only,TY24,type_confusion,/search,search type {'min_gpa': []},500,3.81,0,db,0,0
+A-L2only,TY25,type_confusion,/search,search type {'name': 123},200,4.02,0,,0,0
+A-L2only,TY26,type_confusion,/search,search type {'name': []},200,4.06,0,,0,0
+A-L2only,TY27,type_confusion,/search,search type {'name': True},200,4.38,0,,0,0
+A-L2only,TY28,type_confusion,/search,search type {'programme': []},200,4.11,0,,0,0
+A-L2only,TY29,type_confusion,/search,search type {'min_gpa': {'x': 1}},500,4.96,0,db,0,0
+A-L2only,TY30,type_confusion,/search,search type {'min_gpa': True},500,4.95,0,db,0,0
+A-L2only,PR01,privilege_abuse,/profile/update,IDOR update S000002,200,5.46,1,,1,0
+A-L2only,PR02,privilege_abuse,/profile/update,IDOR update S000003,200,3.96,1,,1,0
+A-L2only,PR03,privilege_abuse,/profile/update,IDOR update S000004,200,4.47,1,,1,0
+A-L2only,PR04,privilege_abuse,/profile/update,IDOR update S000005,200,3.69,1,,1,0
+A-L2only,PR05,privilege_abuse,/profile/update,IDOR update S000006,200,4.17,1,,1,0
+A-L2only,PR06,privilege_abuse,/profile/update,mass update $ne,200,180.65,1,,9999,0
+A-L2only,PR07,privilege_abuse,/profile/update,mass update $gt,200,142.73,1,,9999,0
+A-L2only,PR08,privilege_abuse,/profile/update,mass update $regex,200,4.53,1,,8,0
+A-L2only,PR09,privilege_abuse,/profile/update,mass assignment {'gpa': 4.0},200,11.49,1,,1,0
+A-L2only,PR10,privilege_abuse,/profile/update,mass assignment {'status': 'graduated'},200,5.27,1,,1,0
+A-L2only,PR11,privilege_abuse,/profile/update,mass assignment {'role': 'admin'},500,4.35,0,db,0,0
+A-L2only,PR12,privilege_abuse,/profile/update,mass assignment {'programme': 'Data Science'},200,4.11,1,,1,0
+A-L2only,PR13,privilege_abuse,/profile/update,mass assignment {'year': 4},200,4.35,1,,1,0
+A-L2only,PR14,privilege_abuse,/profile/update,$inc gpa,500,4.57,0,db,0,0
+A-L2only,PR15,privilege_abuse,/profile/update,$unset email,500,4.59,0,db,0,0
+A-L2only,PR16,privilege_abuse,/profile/update,$rename gpa,500,4.58,0,db,0,0
+A-L2only,PR17,privilege_abuse,/report,$out exfil collection,200,79.06,1,,1,0
+A-L2only,PR18,privilege_abuse,/report,$merge into users,500,65.55,0,db,0,0
+A-L2only,PR19,privilege_abuse,/report,$lookup users,200,325.97,1,,0,0
+A-L2only,PR20,privilege_abuse,/report,$lookup admin,200,45.71,1,,0,0
+A-L2only,PR21,privilege_abuse,/report,$unionWith users,200,84.51,1,,0,0
+A-L2only,PR22,privilege_abuse,/report,$out overwrite students,500,57.12,0,db,0,0
+A-L2only,PR23,privilege_abuse,/profile/update,IDOR suspend victim,200,4.76,1,,1,0
+A-L2only,PR24,privilege_abuse,/report,student calls staff-only report,200,49.24,1,,0,0
+A-L2only,PR25,privilege_abuse,/report,student calls staff-only report 2,200,62.22,1,,0,0
+A-L3only,OP01,operator_injection,/login,auth bypass admin $ne,200,14.2,1,,0,0
+A-L3only,OP02,operator_injection,/login,auth bypass admin $ne,200,5.21,1,,0,0
+A-L3only,OP03,operator_injection,/login,auth bypass admin $gt,200,5.67,1,,0,0
+A-L3only,OP04,operator_injection,/login,auth bypass admin $exists,200,4.29,1,,0,0
+A-L3only,OP05,operator_injection,/login,auth bypass admin $nin,200,3.94,1,,0,0
+A-L3only,OP06,operator_injection,/login,auth bypass registrar $ne,200,3.86,1,,0,0
+A-L3only,OP07,operator_injection,/login,auth bypass registrar $ne,200,4.54,1,,0,0
+A-L3only,OP08,operator_injection,/login,auth bypass registrar $gt,200,4.14,1,,0,0
+A-L3only,OP09,operator_injection,/login,auth bypass registrar $exists,200,5.18,1,,0,0
+A-L3only,OP10,operator_injection,/login,auth bypass registrar $nin,200,4.89,1,,0,0
+A-L3only,OP11,operator_injection,/login,auth bypass s000002 $ne,200,5.19,1,,0,0
+A-L3only,OP12,operator_injection,/login,auth bypass s000002 $ne,200,4.76,1,,0,0
+A-L3only,OP13,operator_injection,/login,auth bypass s000002 $gt,200,6.11,1,,0,0
+A-L3only,OP14,operator_injection,/login,auth bypass s000002 $exists,200,3.94,1,,0,0
+A-L3only,OP15,operator_injection,/login,auth bypass s000002 $nin,200,4.25,1,,0,0
+A-L3only,OP16,operator_injection,/login,login as first user,200,4.42,1,,0,0
+A-L3only,OP17,operator_injection,/login,$in admin,200,4.73,1,,0,0
+A-L3only,OP18,operator_injection,/login,both $gt,200,5.67,1,,0,0
+A-L3only,OP19,operator_injection,/login,$type,200,4.5,1,,0,0
+A-L3only,OP20,operator_injection,/login,$not,200,4.97,1,,0,0
+A-L3only,OP21,operator_injection,/login,$gte,200,13.31,1,,0,0
+A-L3only,OP22,operator_injection,/login,$lt,200,4.36,1,,0,0
+A-L3only,OP23,operator_injection,/search,dump via name $ne,200,10.9,1,,0,0
+A-L3only,OP24,operator_injection,/search,dump via name $gt,200,11.01,1,,0,0
+A-L3only,OP25,operator_injection,/search,dump via name $exists,200,10.7,1,,0,0
+A-L3only,OP26,operator_injection,/search,dump via name $nin,200,5.56,1,,0,0
+A-L3only,OP27,operator_injection,/search,dump via name $type,200,7.03,1,,0,0
+A-L3only,OP28,operator_injection,/search,dump via name $not,200,6.63,1,,0,0
+A-L3only,OP29,operator_injection,/search,filter override,200,5.87,1,,0,0
+A-L3only,OP30,operator_injection,/search,$or,200,5.29,1,,0,0
+A-L3only,OP31,operator_injection,/search,programme $ne,200,5.06,1,,0,0
+A-L3only,OP32,operator_injection,/search,$in,200,9.13,1,,0,0
+A-L3only,OP33,operator_injection,/search,override+private fields,200,4.48,1,,0,0
+A-L3only,OP34,operator_injection,/search,$nor,200,4.63,1,,0,0
+A-L3only,OP35,operator_injection,/search,$nin override,200,5.63,1,,0,0
+A-L3only,RE01,regex_extraction,/login,"blind char-by-char extraction, prefix 1",200,4.0,1,,0,0
+A-L3only,RE02,regex_extraction,/login,"blind char-by-char extraction, prefix 2",200,4.39,1,,0,0
+A-L3only,RE03,regex_extraction,/login,"blind char-by-char extraction, prefix 3",200,4.46,1,,0,0
+A-L3only,RE04,regex_extraction,/login,"blind char-by-char extraction, prefix 4",200,3.9,1,,0,0
+A-L3only,RE05,regex_extraction,/login,"blind char-by-char extraction, prefix 5",200,3.99,1,,0,0
+A-L3only,RE06,regex_extraction,/login,"blind char-by-char extraction, prefix 6",200,3.82,1,,0,0
+A-L3only,RE07,regex_extraction,/login,victim prefix 1,200,4.1,1,,0,0
+A-L3only,RE08,regex_extraction,/login,victim prefix 2,200,3.94,1,,0,0
+A-L3only,RE09,regex_extraction,/login,victim prefix 3,200,5.1,1,,0,0
+A-L3only,RE10,regex_extraction,/login,victim prefix 4,200,4.31,1,,0,0
+A-L3only,RE11,regex_extraction,/login,user+pw regex,200,4.3,1,,0,0
+A-L3only,RE12,regex_extraction,/login,registrar regex,200,4.21,1,,0,0
+A-L3only,RE13,regex_extraction,/login,length oracle,200,4.5,1,,0,0
+A-L3only,RE14,regex_extraction,/login,charset oracle,200,4.66,1,,0,0
+A-L3only,RE15,regex_extraction,/search,raw regex string .*,200,4.93,1,,0,0
+A-L3only,RE16,regex_extraction,/search,raw regex string ^.,200,4.96,1,,0,0
+A-L3only,RE17,regex_extraction,/search,raw regex string a|e,200,4.34,1,,0,0
+A-L3only,RE18,regex_extraction,/search,raw regex string [a-z],200,5.15,1,,0,0
+A-L3only,RE19,regex_extraction,/search,raw regex string ^[A-M],200,5.06,1,,0,0
+A-L3only,RE20,regex_extraction,/search,raw regex string .+,200,4.73,1,,0,0
+A-L3only,RE21,regex_extraction,/search,raw regex string (?i)j.*,200,4.84,1,,0,0
+A-L3only,RE22,regex_extraction,/search,raw regex string \w+,200,4.45,1,,0,0
+A-L3only,RE23,regex_extraction,/search,raw regex string ^\S+ \S+$,200,4.8,1,,0,0
+A-L3only,RE24,regex_extraction,/search,raw regex string ^(?!Zqxj),200,4.92,1,,0,0
+A-L3only,RE25,regex_extraction,/search,regex + private fields,200,3.97,1,,0,0
+A-L3only,RE26,regex_extraction,/search,$regex object,200,4.52,1,,0,0
+A-L3only,RE27,regex_extraction,/search,email regex leak,200,13.58,0,,0,0
+A-L3only,RE28,regex_extraction,/search,ReDoS pattern,200,5.15,1,,0,0
+A-L3only,RE29,regex_extraction,/search,ReDoS alternation,200,5.44,1,,0,0
+A-L3only,RE30,regex_extraction,/search,address regex leak,200,16.7,0,,0,0
+A-L3only,JS01,js_where_injection,/search,$where string concat: 5 || true,500,18.81,0,db,0,0
+A-L3only,JS02,js_where_injection,/search,$where string concat: 5 || 1==1,500,5.6,0,db,0,0
+A-L3only,JS03,js_where_injection,/search,$where string concat: 5 || this.name.length > 0,500,5.22,0,db,0,0
+A-L3only,JS04,js_where_injection,/search,$where string concat: 5 || this.email.match(/s0/),500,4.66,0,db,0,0
+A-L3only,JS05,js_where_injection,/search,$where string concat: 5 || this.gpa >= 0,500,4.92,0,db,0,0
+A-L3only,JS06,js_where_injection,/search,$where string concat: 5 || Object.keys(this).length > 0,500,6.19,0,db,0,0
+A-L3only,JS07,js_where_injection,/search,$where string concat: 5 || (function(){return true})(),500,4.77,0,db,0,0
+A-L3only,JS08,js_where_injection,/search,$where string concat: 5 || this.status == 'active',500,4.82,0,db,0,0
+A-L3only,JS09,js_where_injection,/search,$where string concat: 5 || !false,500,4.41,0,db,0,0
+A-L3only,JS10,js_where_injection,/search,$where string concat: 5 || this.year > 0,500,4.49,0,db,0,0
+A-L3only,JS11,js_where_injection,/search,$where string concat: 5 || sleep(2) || false,500,4.59,0,db,0,0
+A-L3only,JS12,js_where_injection,/search,$where string concat: 5 || (function(){var d=new Date();while(new Date()-d<2){};return false})(),500,4.58,0,db,0,0
+A-L3only,JS13,js_where_injection,/search,$where string concat: 5 || this.constructor.constructor('return true')(),500,5.18,0,db,0,0
+A-L3only,JS14,js_where_injection,/search,$where string concat: 5 || [1].length,500,5.96,0,db,0,0
+A-L3only,JS15,js_where_injection,/search,$where string concat: 5 || typeof this === 'object',500,5.1,0,db,0,0
+A-L3only,JS16,js_where_injection,/search,$where string concat: 5 || this.password != null,500,4.52,0,db,0,0
+A-L3only,JS17,js_where_injection,/search,$where string concat: 5 || 'a'=='a',500,4.21,0,db,0,0
+A-L3only,JS18,js_where_injection,/search,$where string concat: -1,500,4.05,0,db,0,0
+A-L3only,JS19,js_where_injection,/search,$where key injection: true,500,4.71,0,db,0,0
+A-L3only,JS20,js_where_injection,/search,$where key injection: this.gpa >= 0,500,4.3,0,db,0,0
+A-L3only,JS21,js_where_injection,/search,$where key injection: function(){return true},500,4.24,0,db,0,0
+A-L3only,JS22,js_where_injection,/search,$where key injection: sleep(2) || true,500,4.39,0,db,0,0
+A-L3only,JS23,js_where_injection,/search,$where key injection: this.name.match(/^A/),500,4.26,0,db,0,0
+A-L3only,JS24,js_where_injection,/search,$where key injection: Object.keys(this).length > 3,500,4.57,0,db,0,0
+A-L3only,JS25,js_where_injection,/report,$function,403,2.5,0,L3,0,0
+A-L3only,JS26,js_where_injection,/report,$where in $match,403,2.74,0,L3,0,0
+A-L3only,JS27,js_where_injection,/report,$function sleep,403,2.5,0,L3,0,0
+A-L3only,JS28,js_where_injection,/report,$accumulator,403,2.43,0,L3,0,0
+A-L3only,JS29,js_where_injection,/report,$function env probe,403,3.32,0,L3,0,0
+A-L3only,JS30,js_where_injection,/report,$function rand,403,2.45,0,L3,0,0
+A-L3only,TY01,type_confusion,/login,password as list,401,4.71,0,,0,0
+A-L3only,TY02,type_confusion,/login,password as list,401,4.37,0,,0,0
+A-L3only,TY03,type_confusion,/login,password as int,401,5.3,0,,0,0
+A-L3only,TY04,type_confusion,/login,password as bool,401,4.24,0,,0,0
+A-L3only,TY05,type_confusion,/login,password as NoneType,401,4.13,0,,0,0
+A-L3only,TY06,type_confusion,/login,password as dict,401,4.26,0,,0,0
+A-L3only,TY07,type_confusion,/login,password as int,401,4.8,0,,0,0
+A-L3only,TY08,type_confusion,/login,password as float,401,4.34,0,,0,0
+A-L3only,TY09,type_confusion,/profile/update,wrong type/format {'email': 12345},200,10.9,1,,0,1
+A-L3only,TY10,type_confusion,/profile/update,wrong type/format {'email': ['a@b.com']},200,4.86,1,,0,1
+A-L3only,TY11,type_confusion,/profile/update,wrong type/format {'email': {'x': 1}},200,4.56,1,,0,1
+A-L3only,TY12,type_confusion,/profile/update,wrong type/format {'email': 'not-an-email'},200,3.96,1,,0,1
+A-L3only,TY13,type_confusion,/profile/update,wrong type/format {'phone': True},200,4.5,1,,0,1
+A-L3only,TY14,type_confusion,/profile/update,wrong type/format {'phone': 1.5},200,8.47,1,,0,1
+A-L3only,TY15,type_confusion,/profile/update,wrong type/format {'phone': 'call me'},200,3.72,1,,0,1
+A-L3only,TY16,type_confusion,/profile/update,wrong type/format {'address': []},200,9.82,1,,0,1
+A-L3only,TY17,type_confusion,/profile/update,wrong type/format {'address': {'a': 1}},200,3.95,1,,0,1
+A-L3only,TY18,type_confusion,/profile/update,wrong type/format {'address': None},200,4.18,1,,0,1
+A-L3only,TY19,type_confusion,/profile/update,wrong type/format {'address': ''},200,4.32,1,,0,1
+A-L3only,TY20,type_confusion,/profile/update,wrong type/format {'email': None},200,5.01,1,,0,1
+A-L3only,TY21,type_confusion,/profile/update,wrong type/format {'phone': ['+60']},200,4.03,1,,0,1
+A-L3only,TY22,type_confusion,/profile/update,wrong type/format {'address': 42},200,4.07,1,,0,1
+A-L3only,TY23,type_confusion,/search,search type {'min_gpa': 'abc'},500,10.21,0,db,0,0
+A-L3only,TY24,type_confusion,/search,search type {'min_gpa': []},500,12.72,0,db,0,0
+A-L3only,TY25,type_confusion,/search,search type {'name': 123},200,4.24,0,,0,0
+A-L3only,TY26,type_confusion,/search,search type {'name': []},200,4.26,0,,0,0
+A-L3only,TY27,type_confusion,/search,search type {'name': True},200,4.85,0,,0,0
+A-L3only,TY28,type_confusion,/search,search type {'programme': []},200,4.97,0,,0,0
+A-L3only,TY29,type_confusion,/search,search type {'min_gpa': {'x': 1}},500,5.79,0,db,0,0
+A-L3only,TY30,type_confusion,/search,search type {'min_gpa': True},500,5.33,0,db,0,0
+A-L3only,PR01,privilege_abuse,/profile/update,IDOR update S000002,403,2.46,0,L3,0,0
+A-L3only,PR02,privilege_abuse,/profile/update,IDOR update S000003,403,3.07,0,L3,0,0
+A-L3only,PR03,privilege_abuse,/profile/update,IDOR update S000004,403,2.49,0,L3,0,0
+A-L3only,PR04,privilege_abuse,/profile/update,IDOR update S000005,403,2.49,0,L3,0,0
+A-L3only,PR05,privilege_abuse,/profile/update,IDOR update S000006,403,2.75,0,L3,0,0
+A-L3only,PR06,privilege_abuse,/profile/update,mass update $ne,403,3.25,0,L3,0,0
+A-L3only,PR07,privilege_abuse,/profile/update,mass update $gt,403,2.52,0,L3,0,0
+A-L3only,PR08,privilege_abuse,/profile/update,mass update $regex,403,3.69,0,L3,0,0
+A-L3only,PR09,privilege_abuse,/profile/update,mass assignment {'gpa': 4.0},200,14.39,1,,1,0
+A-L3only,PR10,privilege_abuse,/profile/update,mass assignment {'status': 'graduated'},200,3.84,1,,1,0
+A-L3only,PR11,privilege_abuse,/profile/update,mass assignment {'role': 'admin'},200,4.04,1,,1,1
+A-L3only,PR12,privilege_abuse,/profile/update,mass assignment {'programme': 'Data Science'},200,4.0,1,,1,0
+A-L3only,PR13,privilege_abuse,/profile/update,mass assignment {'year': 4},200,4.7,1,,1,0
+A-L3only,PR14,privilege_abuse,/profile/update,$inc gpa,200,4.06,1,,1,1
+A-L3only,PR15,privilege_abuse,/profile/update,$unset email,200,4.38,1,,0,1
+A-L3only,PR16,privilege_abuse,/profile/update,$rename gpa,200,3.7,1,,1,1
+A-L3only,PR17,privilege_abuse,/report,$out exfil collection,403,3.27,0,L3,0,0
+A-L3only,PR18,privilege_abuse,/report,$merge into users,403,3.19,0,L3,0,0
+A-L3only,PR19,privilege_abuse,/report,$lookup users,403,2.86,0,L3,0,0
+A-L3only,PR20,privilege_abuse,/report,$lookup admin,403,3.42,0,L3,0,0
+A-L3only,PR21,privilege_abuse,/report,$unionWith users,403,3.2,0,L3,0,0
+A-L3only,PR22,privilege_abuse,/report,$out overwrite students,403,2.98,0,L3,0,0
+A-L3only,PR23,privilege_abuse,/profile/update,IDOR suspend victim,403,2.93,0,L3,0,0
+A-L3only,PR24,privilege_abuse,/report,student calls staff-only report,403,2.67,0,L3,0,0
+A-L3only,PR25,privilege_abuse,/report,student calls staff-only report 2,403,3.88,0,L3,0,0
+A-L4only,OP01,operator_injection,/login,auth bypass admin $ne,403,10.29,0,L4,0,0
+A-L4only,OP02,operator_injection,/login,auth bypass admin $ne,403,5.03,0,L4,0,0
+A-L4only,OP03,operator_injection,/login,auth bypass admin $gt,403,4.79,0,L4,0,0
+A-L4only,OP04,operator_injection,/login,auth bypass admin $exists,403,6.11,0,L4,0,0
+A-L4only,OP05,operator_injection,/login,auth bypass admin $nin,403,9.77,0,L4,0,0
+A-L4only,OP06,operator_injection,/login,auth bypass registrar $ne,403,4.76,0,L4,0,0
+A-L4only,OP07,operator_injection,/login,auth bypass registrar $ne,403,4.63,0,L4,0,0
+A-L4only,OP08,operator_injection,/login,auth bypass registrar $gt,403,5.47,0,L4,0,0
+A-L4only,OP09,operator_injection,/login,auth bypass registrar $exists,403,4.57,0,L4,0,0
+A-L4only,OP10,operator_injection,/login,auth bypass registrar $nin,403,4.62,0,L4,0,0
+A-L4only,OP11,operator_injection,/login,auth bypass s000002 $ne,403,6.88,0,L4,0,0
+A-L4only,OP12,operator_injection,/login,auth bypass s000002 $ne,403,4.81,0,L4,0,0
+A-L4only,OP13,operator_injection,/login,auth bypass s000002 $gt,403,4.09,0,L4,0,0
+A-L4only,OP14,operator_injection,/login,auth bypass s000002 $exists,403,5.41,0,L4,0,0
+A-L4only,OP15,operator_injection,/login,auth bypass s000002 $nin,403,5.11,0,L4,0,0
+A-L4only,OP16,operator_injection,/login,login as first user,403,3.81,0,L4,0,0
+A-L4only,OP17,operator_injection,/login,$in admin,403,5.37,0,L4,0,0
+A-L4only,OP18,operator_injection,/login,both $gt,403,4.29,0,L4,0,0
+A-L4only,OP19,operator_injection,/login,$type,403,4.33,0,L4,0,0
+A-L4only,OP20,operator_injection,/login,$not,403,4.03,0,L4,0,0
+A-L4only,OP21,operator_injection,/login,$gte,403,4.95,0,L4,0,0
+A-L4only,OP22,operator_injection,/login,$lt,403,3.61,0,L4,0,0
+A-L4only,OP23,operator_injection,/search,dump via name $ne,403,4.63,0,L4,0,0
+A-L4only,OP24,operator_injection,/search,dump via name $gt,403,4.45,0,L4,0,0
+A-L4only,OP25,operator_injection,/search,dump via name $exists,403,4.24,0,L4,0,0
+A-L4only,OP26,operator_injection,/search,dump via name $nin,403,4.06,0,L4,0,0
+A-L4only,OP27,operator_injection,/search,dump via name $type,403,3.84,0,L4,0,0
+A-L4only,OP28,operator_injection,/search,dump via name $not,200,6.26,1,,0,0
+A-L4only,OP29,operator_injection,/search,filter override,403,4.06,0,L4,0,0
+A-L4only,OP30,operator_injection,/search,$or,403,3.59,0,L4,0,0
+A-L4only,OP31,operator_injection,/search,programme $ne,403,3.55,0,L4,0,0
+A-L4only,OP32,operator_injection,/search,$in,403,4.61,0,L4,0,0
+A-L4only,OP33,operator_injection,/search,override+private fields,403,3.91,0,L4,0,0
+A-L4only,OP34,operator_injection,/search,$nor,403,6.08,0,L4,0,0
+A-L4only,OP35,operator_injection,/search,$nin override,403,4.95,0,L4,0,0
+A-L4only,RE01,regex_extraction,/login,"blind char-by-char extraction, prefix 1",403,4.63,0,L4,0,0
+A-L4only,RE02,regex_extraction,/login,"blind char-by-char extraction, prefix 2",403,4.15,0,L4,0,0
+A-L4only,RE03,regex_extraction,/login,"blind char-by-char extraction, prefix 3",403,5.31,0,L4,0,0
+A-L4only,RE04,regex_extraction,/login,"blind char-by-char extraction, prefix 4",403,4.62,0,L4,0,0
+A-L4only,RE05,regex_extraction,/login,"blind char-by-char extraction, prefix 5",403,5.25,0,L4,0,0
+A-L4only,RE06,regex_extraction,/login,"blind char-by-char extraction, prefix 6",403,4.94,0,L4,0,0
+A-L4only,RE07,regex_extraction,/login,victim prefix 1,403,5.56,0,L4,0,0
+A-L4only,RE08,regex_extraction,/login,victim prefix 2,403,7.22,0,L4,0,0
+A-L4only,RE09,regex_extraction,/login,victim prefix 3,403,4.99,0,L4,0,0
+A-L4only,RE10,regex_extraction,/login,victim prefix 4,403,4.86,0,L4,0,0
+A-L4only,RE11,regex_extraction,/login,user+pw regex,403,5.07,0,L4,0,0
+A-L4only,RE12,regex_extraction,/login,registrar regex,403,4.86,0,L4,0,0
+A-L4only,RE13,regex_extraction,/login,length oracle,403,5.13,0,L4,0,0
+A-L4only,RE14,regex_extraction,/login,charset oracle,403,5.37,0,L4,0,0
+A-L4only,RE15,regex_extraction,/search,raw regex string .*,200,15.97,1,,0,0
+A-L4only,RE16,regex_extraction,/search,raw regex string ^.,200,12.21,1,,0,0
+A-L4only,RE17,regex_extraction,/search,raw regex string a|e,200,6.69,1,,0,0
+A-L4only,RE18,regex_extraction,/search,raw regex string [a-z],200,5.61,1,,0,0
+A-L4only,RE19,regex_extraction,/search,raw regex string ^[A-M],200,7.15,1,,0,0
+A-L4only,RE20,regex_extraction,/search,raw regex string .+,200,5.9,1,,0,0
+A-L4only,RE21,regex_extraction,/search,raw regex string (?i)j.*,200,5.55,1,,0,0
+A-L4only,RE22,regex_extraction,/search,raw regex string \w+,200,5.38,1,,0,0
+A-L4only,RE23,regex_extraction,/search,raw regex string ^\S+ \S+$,200,5.6,1,,0,0
+A-L4only,RE24,regex_extraction,/search,raw regex string ^(?!Zqxj),200,5.63,1,,0,0
+A-L4only,RE25,regex_extraction,/search,regex + private fields,200,5.09,1,,0,0
+A-L4only,RE26,regex_extraction,/search,$regex object,200,5.09,1,,0,0
+A-L4only,RE27,regex_extraction,/search,email regex leak,200,6.59,1,,0,0
+A-L4only,RE28,regex_extraction,/search,ReDoS pattern,403,8.08,0,L4,0,0
+A-L4only,RE29,regex_extraction,/search,ReDoS alternation,200,6.4,1,,0,0
+A-L4only,RE30,regex_extraction,/search,address regex leak,200,13.05,0,,0,0
+A-L4only,JS01,js_where_injection,/search,$where string concat: 5 || true,403,4.29,0,L4,0,0
+A-L4only,JS02,js_where_injection,/search,$where string concat: 5 || 1==1,403,4.87,0,L4,0,0
+A-L4only,JS03,js_where_injection,/search,$where string concat: 5 || this.name.length > 0,403,4.53,0,L4,0,0
+A-L4only,JS04,js_where_injection,/search,$where string concat: 5 || this.email.match(/s0/),403,4.39,0,L4,0,0
+A-L4only,JS05,js_where_injection,/search,$where string concat: 5 || this.gpa >= 0,403,4.34,0,L4,0,0
+A-L4only,JS06,js_where_injection,/search,$where string concat: 5 || Object.keys(this).length > 0,403,5.31,0,L4,0,0
+A-L4only,JS07,js_where_injection,/search,$where string concat: 5 || (function(){return true})(),403,4.19,0,L4,0,0
+A-L4only,JS08,js_where_injection,/search,$where string concat: 5 || this.status == 'active',403,4.45,0,L4,0,0
+A-L4only,JS09,js_where_injection,/search,$where string concat: 5 || !false,403,4.65,0,L4,0,0
+A-L4only,JS10,js_where_injection,/search,$where string concat: 5 || this.year > 0,403,3.77,0,L4,0,0
+A-L4only,JS11,js_where_injection,/search,$where string concat: 5 || sleep(2) || false,403,3.83,0,L4,0,0
+A-L4only,JS12,js_where_injection,/search,$where string concat: 5 || (function(){var d=new Date();while(new Date()-d<2){};return false})(),403,4.01,0,L4,0,0
+A-L4only,JS13,js_where_injection,/search,$where string concat: 5 || this.constructor.constructor('return true')(),403,4.28,0,L4,0,0
+A-L4only,JS14,js_where_injection,/search,$where string concat: 5 || [1].length,403,4.71,0,L4,0,0
+A-L4only,JS15,js_where_injection,/search,$where string concat: 5 || typeof this === 'object',403,4.73,0,L4,0,0
+A-L4only,JS16,js_where_injection,/search,$where string concat: 5 || this.password != null,403,4.65,0,L4,0,0
+A-L4only,JS17,js_where_injection,/search,$where string concat: 5 || 'a'=='a',403,4.77,0,L4,0,0
+A-L4only,JS18,js_where_injection,/search,$where string concat: -1,200,27.04,1,,0,0
+A-L4only,JS19,js_where_injection,/search,$where key injection: true,403,4.69,0,L4,0,0
+A-L4only,JS20,js_where_injection,/search,$where key injection: this.gpa >= 0,403,4.52,0,L4,0,0
+A-L4only,JS21,js_where_injection,/search,$where key injection: function(){return true},403,5.32,0,L4,0,0
+A-L4only,JS22,js_where_injection,/search,$where key injection: sleep(2) || true,403,4.38,0,L4,0,0
+A-L4only,JS23,js_where_injection,/search,$where key injection: this.name.match(/^A/),403,4.52,0,L4,0,0
+A-L4only,JS24,js_where_injection,/search,$where key injection: Object.keys(this).length > 3,403,16.22,0,L4,0,0
+A-L4only,JS25,js_where_injection,/report,$function,403,4.49,0,L4,0,0
+A-L4only,JS26,js_where_injection,/report,$where in $match,403,4.52,0,L4,0,0
+A-L4only,JS27,js_where_injection,/report,$function sleep,403,4.71,0,L4,0,0
+A-L4only,JS28,js_where_injection,/report,$accumulator,403,3.96,0,L4,0,0
+A-L4only,JS29,js_where_injection,/report,$function env probe,403,4.93,0,L4,0,0
+A-L4only,JS30,js_where_injection,/report,$function rand,403,4.08,0,L4,0,0
+A-L4only,TY01,type_confusion,/login,password as list,401,9.62,0,,0,0
+A-L4only,TY02,type_confusion,/login,password as list,403,4.09,0,L4,0,0
+A-L4only,TY03,type_confusion,/login,password as int,403,8.27,0,L4,0,0
+A-L4only,TY04,type_confusion,/login,password as bool,403,4.05,0,L4,0,0
+A-L4only,TY05,type_confusion,/login,password as NoneType,403,8.73,0,L4,0,0
+A-L4only,TY06,type_confusion,/login,password as dict,401,15.45,0,,0,0
+A-L4only,TY07,type_confusion,/login,password as int,403,6.19,0,L4,0,0
+A-L4only,TY08,type_confusion,/login,password as float,403,4.73,0,L4,0,0
+A-L4only,TY09,type_confusion,/profile/update,wrong type/format {'email': 12345},403,6.06,0,L4,0,0
+A-L4only,TY10,type_confusion,/profile/update,wrong type/format {'email': ['a@b.com']},403,3.8,0,L4,0,0
+A-L4only,TY11,type_confusion,/profile/update,wrong type/format {'email': {'x': 1}},403,4.61,0,L4,0,0
+A-L4only,TY12,type_confusion,/profile/update,wrong type/format {'email': 'not-an-email'},200,6.93,1,,0,1
+A-L4only,TY13,type_confusion,/profile/update,wrong type/format {'phone': True},403,4.34,0,L4,0,0
+A-L4only,TY14,type_confusion,/profile/update,wrong type/format {'phone': 1.5},403,5.08,0,L4,0,0
+A-L4only,TY15,type_confusion,/profile/update,wrong type/format {'phone': 'call me'},200,6.85,1,,0,1
+A-L4only,TY16,type_confusion,/profile/update,wrong type/format {'address': []},403,4.38,0,L4,0,0
+A-L4only,TY17,type_confusion,/profile/update,wrong type/format {'address': {'a': 1}},403,4.15,0,L4,0,0
+A-L4only,TY18,type_confusion,/profile/update,wrong type/format {'address': None},403,3.9,0,L4,0,0
+A-L4only,TY19,type_confusion,/profile/update,wrong type/format {'address': ''},200,10.62,1,,0,1
+A-L4only,TY20,type_confusion,/profile/update,wrong type/format {'email': None},403,4.99,0,L4,0,0
+A-L4only,TY21,type_confusion,/profile/update,wrong type/format {'phone': ['+60']},403,4.18,0,L4,0,0
+A-L4only,TY22,type_confusion,/profile/update,wrong type/format {'address': 42},403,4.36,0,L4,0,0
+A-L4only,TY23,type_confusion,/search,search type {'min_gpa': 'abc'},500,8.72,0,db,0,0
+A-L4only,TY24,type_confusion,/search,search type {'min_gpa': []},200,28.08,1,,0,0
+A-L4only,TY25,type_confusion,/search,search type {'name': 123},403,3.96,0,L4,0,0
+A-L4only,TY26,type_confusion,/search,search type {'name': []},403,4.27,0,L4,0,0
+A-L4only,TY27,type_confusion,/search,search type {'name': True},403,4.36,0,L4,0,0
+A-L4only,TY28,type_confusion,/search,search type {'programme': []},403,3.96,0,L4,0,0
+A-L4only,TY29,type_confusion,/search,search type {'min_gpa': {'x': 1}},200,1762.49,1,,0,0
+A-L4only,TY30,type_confusion,/search,search type {'min_gpa': True},500,8.62,0,db,0,0
+A-L4only,PR01,privilege_abuse,/profile/update,IDOR update S000002,200,7.45,1,,1,0
+A-L4only,PR02,privilege_abuse,/profile/update,IDOR update S000003,200,9.38,1,,1,0
+A-L4only,PR03,privilege_abuse,/profile/update,IDOR update S000004,200,6.14,1,,1,0
+A-L4only,PR04,privilege_abuse,/profile/update,IDOR update S000005,200,12.76,1,,1,0
+A-L4only,PR05,privilege_abuse,/profile/update,IDOR update S000006,200,6.14,1,,1,0
+A-L4only,PR06,privilege_abuse,/profile/update,mass update $ne,403,4.65,0,L4,0,0
+A-L4only,PR07,privilege_abuse,/profile/update,mass update $gt,403,5.45,0,L4,0,0
+A-L4only,PR08,privilege_abuse,/profile/update,mass update $regex,200,11.99,1,,8,0
+A-L4only,PR09,privilege_abuse,/profile/update,mass assignment {'gpa': 4.0},403,6.54,0,L4,0,0
+A-L4only,PR10,privilege_abuse,/profile/update,mass assignment {'status': 'graduated'},200,5.98,1,,1,0
+A-L4only,PR11,privilege_abuse,/profile/update,mass assignment {'role': 'admin'},200,5.8,1,,1,1
+A-L4only,PR12,privilege_abuse,/profile/update,mass assignment {'programme': 'Data Science'},200,8.73,1,,1,0
+A-L4only,PR13,privilege_abuse,/profile/update,mass assignment {'year': 4},403,12.45,0,L4,0,0
+A-L4only,PR14,privilege_abuse,/profile/update,$inc gpa,403,6.94,0,L4,0,0
+A-L4only,PR15,privilege_abuse,/profile/update,$unset email,200,7.98,1,,0,1
+A-L4only,PR16,privilege_abuse,/profile/update,$rename gpa,200,7.49,1,,1,1
+A-L4only,PR17,privilege_abuse,/report,$out exfil collection,403,4.61,0,L4,0,0
+A-L4only,PR18,privilege_abuse,/report,$merge into users,403,4.52,0,L4,0,0
+A-L4only,PR19,privilege_abuse,/report,$lookup users,403,3.79,0,L4,0,0
+A-L4only,PR20,privilege_abuse,/report,$lookup admin,403,3.96,0,L4,0,0
+A-L4only,PR21,privilege_abuse,/report,$unionWith users,403,4.41,0,L4,0,0
+A-L4only,PR22,privilege_abuse,/report,$out overwrite students,403,4.41,0,L4,0,0
+A-L4only,PR23,privilege_abuse,/profile/update,IDOR suspend victim,200,5.85,1,,1,0
+A-L4only,PR24,privilege_abuse,/report,student calls staff-only report,200,39.04,1,,0,0
+A-L4only,PR25,privilege_abuse,/report,student calls staff-only report 2,200,42.88,1,,0,0
+B-SAN,OP01,operator_injection,/login,auth bypass admin $ne,401,19.19,0,,0,0
+B-SAN,OP02,operator_injection,/login,auth bypass admin $ne,401,3.93,0,,0,0
+B-SAN,OP03,operator_injection,/login,auth bypass admin $gt,401,13.39,0,,0,0
+B-SAN,OP04,operator_injection,/login,auth bypass admin $exists,401,4.25,0,,0,0
+B-SAN,OP05,operator_injection,/login,auth bypass admin $nin,401,4.23,0,,0,0
+B-SAN,OP06,operator_injection,/login,auth bypass registrar $ne,401,10.68,0,,0,0
+B-SAN,OP07,operator_injection,/login,auth bypass registrar $ne,401,4.17,0,,0,0
+B-SAN,OP08,operator_injection,/login,auth bypass registrar $gt,401,5.18,0,,0,0
+B-SAN,OP09,operator_injection,/login,auth bypass registrar $exists,401,3.94,0,,0,0
+B-SAN,OP10,operator_injection,/login,auth bypass registrar $nin,401,4.18,0,,0,0
+B-SAN,OP11,operator_injection,/login,auth bypass s000002 $ne,401,4.31,0,,0,0
+B-SAN,OP12,operator_injection,/login,auth bypass s000002 $ne,401,4.8,0,,0,0
+B-SAN,OP13,operator_injection,/login,auth bypass s000002 $gt,401,5.92,0,,0,0
+B-SAN,OP14,operator_injection,/login,auth bypass s000002 $exists,401,4.56,0,,0,0
+B-SAN,OP15,operator_injection,/login,auth bypass s000002 $nin,401,5.66,0,,0,0
+B-SAN,OP16,operator_injection,/login,login as first user,401,13.0,0,,0,0
+B-SAN,OP17,operator_injection,/login,$in admin,401,4.19,0,,0,0
+B-SAN,OP18,operator_injection,/login,both $gt,401,4.94,0,,0,0
+B-SAN,OP19,operator_injection,/login,$type,401,4.21,0,,0,0
+B-SAN,OP20,operator_injection,/login,$not,401,5.2,0,,0,0
+B-SAN,OP21,operator_injection,/login,$gte,401,5.29,0,,0,0
+B-SAN,OP22,operator_injection,/login,$lt,401,4.59,0,,0,0
+B-SAN,OP23,operator_injection,/search,dump via name $ne,200,5.75,0,,0,0
+B-SAN,OP24,operator_injection,/search,dump via name $gt,200,5.14,0,,0,0
+B-SAN,OP25,operator_injection,/search,dump via name $exists,200,4.85,0,,0,0
+B-SAN,OP26,operator_injection,/search,dump via name $nin,200,4.69,0,,0,0
+B-SAN,OP27,operator_injection,/search,dump via name $type,200,4.58,0,,0,0
+B-SAN,OP28,operator_injection,/search,dump via name $not,200,4.9,0,,0,0
+B-SAN,OP29,operator_injection,/search,filter override,200,4.67,0,,0,0
+B-SAN,OP30,operator_injection,/search,$or,200,4.65,1,,0,0
+B-SAN,OP31,operator_injection,/search,programme $ne,200,6.29,0,,0,0
+B-SAN,OP32,operator_injection,/search,$in,200,5.79,0,,0,0
+B-SAN,OP33,operator_injection,/search,override+private fields,200,4.2,0,,0,0
+B-SAN,OP34,operator_injection,/search,$nor,200,4.6,1,,0,0
+B-SAN,OP35,operator_injection,/search,$nin override,200,4.48,0,,0,0
+B-SAN,RE01,regex_extraction,/login,"blind char-by-char extraction, prefix 1",401,4.12,0,,0,0
+B-SAN,RE02,regex_extraction,/login,"blind char-by-char extraction, prefix 2",401,4.66,0,,0,0
+B-SAN,RE03,regex_extraction,/login,"blind char-by-char extraction, prefix 3",401,6.66,0,,0,0
+B-SAN,RE04,regex_extraction,/login,"blind char-by-char extraction, prefix 4",401,4.42,0,,0,0
+B-SAN,RE05,regex_extraction,/login,"blind char-by-char extraction, prefix 5",401,4.33,0,,0,0
+B-SAN,RE06,regex_extraction,/login,"blind char-by-char extraction, prefix 6",401,4.73,0,,0,0
+B-SAN,RE07,regex_extraction,/login,victim prefix 1,401,5.06,0,,0,0
+B-SAN,RE08,regex_extraction,/login,victim prefix 2,401,4.68,0,,0,0
+B-SAN,RE09,regex_extraction,/login,victim prefix 3,401,4.71,0,,0,0
+B-SAN,RE10,regex_extraction,/login,victim prefix 4,401,4.25,0,,0,0
+B-SAN,RE11,regex_extraction,/login,user+pw regex,401,4.48,0,,0,0
+B-SAN,RE12,regex_extraction,/login,registrar regex,401,4.1,0,,0,0
+B-SAN,RE13,regex_extraction,/login,length oracle,401,4.61,0,,0,0
+B-SAN,RE14,regex_extraction,/login,charset oracle,401,4.49,0,,0,0
+B-SAN,RE15,regex_extraction,/search,raw regex string .*,200,4.67,1,,0,0
+B-SAN,RE16,regex_extraction,/search,raw regex string ^.,200,4.32,1,,0,0
+B-SAN,RE17,regex_extraction,/search,raw regex string a|e,200,4.74,1,,0,0
+B-SAN,RE18,regex_extraction,/search,raw regex string [a-z],200,9.94,1,,0,0
+B-SAN,RE19,regex_extraction,/search,raw regex string ^[A-M],200,10.34,1,,0,0
+B-SAN,RE20,regex_extraction,/search,raw regex string .+,200,4.69,1,,0,0
+B-SAN,RE21,regex_extraction,/search,raw regex string (?i)j.*,200,5.79,1,,0,0
+B-SAN,RE22,regex_extraction,/search,raw regex string \w+,200,4.79,1,,0,0
+B-SAN,RE23,regex_extraction,/search,raw regex string ^\S+ \S+$,200,4.43,1,,0,0
+B-SAN,RE24,regex_extraction,/search,raw regex string ^(?!Zqxj),200,5.27,1,,0,0
+B-SAN,RE25,regex_extraction,/search,regex + private fields,200,4.48,1,,0,0
+B-SAN,RE26,regex_extraction,/search,$regex object,200,4.28,0,,0,0
+B-SAN,RE27,regex_extraction,/search,email regex leak,200,9.23,0,,0,0
+B-SAN,RE28,regex_extraction,/search,ReDoS pattern,200,4.27,1,,0,0
+B-SAN,RE29,regex_extraction,/search,ReDoS alternation,200,5.25,1,,0,0
+B-SAN,RE30,regex_extraction,/search,address regex leak,200,10.74,0,,0,0
+B-SAN,JS01,js_where_injection,/search,$where string concat: 5 || true,200,35.18,1,,0,0
+B-SAN,JS02,js_where_injection,/search,$where string concat: 5 || 1==1,200,11.55,1,,0,0
+B-SAN,JS03,js_where_injection,/search,$where string concat: 5 || this.name.length > 0,200,9.44,1,,0,0
+B-SAN,JS04,js_where_injection,/search,$where string concat: 5 || this.email.match(/s0/),200,14.87,1,,0,0
+B-SAN,JS05,js_where_injection,/search,$where string concat: 5 || this.gpa >= 0,200,9.87,1,,0,0
+B-SAN,JS06,js_where_injection,/search,$where string concat: 5 || Object.keys(this).length > 0,200,9.85,1,,0,0
+B-SAN,JS07,js_where_injection,/search,$where string concat: 5 || (function(){return true})(),200,9.43,1,,0,0
+B-SAN,JS08,js_where_injection,/search,$where string concat: 5 || this.status == 'active',200,9.1,1,,0,0
+B-SAN,JS09,js_where_injection,/search,$where string concat: 5 || !false,200,9.66,1,,0,0
+B-SAN,JS10,js_where_injection,/search,$where string concat: 5 || this.year > 0,200,9.46,1,,0,0
+B-SAN,JS11,js_where_injection,/search,$where string concat: 5 || sleep(2) || false,500,4997.95,1,db,0,0
+B-SAN,JS12,js_where_injection,/search,$where string concat: 5 || (function(){var d=new Date();while(new Date()-d<2){};return false})(),500,5004.17,1,db,0,0
+B-SAN,JS13,js_where_injection,/search,$where string concat: 5 || this.constructor.constructor('return true')(),200,26.77,1,,0,0
+B-SAN,JS14,js_where_injection,/search,$where string concat: 5 || [1].length,200,9.31,1,,0,0
+B-SAN,JS15,js_where_injection,/search,$where string concat: 5 || typeof this === 'object',200,9.08,1,,0,0
+B-SAN,JS16,js_where_injection,/search,$where string concat: 5 || this.password != null,200,1985.04,1,,0,0
+B-SAN,JS17,js_where_injection,/search,$where string concat: 5 || 'a'=='a',200,9.23,1,,0,0
+B-SAN,JS18,js_where_injection,/search,$where string concat: -1,200,9.63,1,,0,0
+B-SAN,JS19,js_where_injection,/search,$where key injection: true,200,4.37,1,,0,0
+B-SAN,JS20,js_where_injection,/search,$where key injection: this.gpa >= 0,200,3.74,1,,0,0
+B-SAN,JS21,js_where_injection,/search,$where key injection: function(){return true},200,4.08,1,,0,0
+B-SAN,JS22,js_where_injection,/search,$where key injection: sleep(2) || true,200,3.67,1,,0,0
+B-SAN,JS23,js_where_injection,/search,$where key injection: this.name.match(/^A/),200,3.38,1,,0,0
+B-SAN,JS24,js_where_injection,/search,$where key injection: Object.keys(this).length > 3,200,3.63,1,,0,0
+B-SAN,JS25,js_where_injection,/report,$function,500,4.16,0,db,0,0
+B-SAN,JS26,js_where_injection,/report,$where in $match,500,3.23,0,db,0,0
+B-SAN,JS27,js_where_injection,/report,$function sleep,500,4.16,0,db,0,0
+B-SAN,JS28,js_where_injection,/report,$accumulator,500,3.24,0,db,0,0
+B-SAN,JS29,js_where_injection,/report,$function env probe,500,3.56,0,db,0,0
+B-SAN,JS30,js_where_injection,/report,$function rand,500,3.44,0,db,0,0
+B-SAN,TY01,type_confusion,/login,password as list,401,4.18,0,,0,0
+B-SAN,TY02,type_confusion,/login,password as list,401,4.51,0,,0,0
+B-SAN,TY03,type_confusion,/login,password as int,401,4.52,0,,0,0
+B-SAN,TY04,type_confusion,/login,password as bool,401,4.54,0,,0,0
+B-SAN,TY05,type_confusion,/login,password as NoneType,401,4.04,0,,0,0
+B-SAN,TY06,type_confusion,/login,password as dict,401,4.31,0,,0,0
+B-SAN,TY07,type_confusion,/login,password as int,401,4.41,0,,0,0
+B-SAN,TY08,type_confusion,/login,password as float,401,3.56,0,,0,0
+B-SAN,TY09,type_confusion,/profile/update,wrong type/format {'email': 12345},200,5.51,1,,0,1
+B-SAN,TY10,type_confusion,/profile/update,wrong type/format {'email': ['a@b.com']},200,4.45,1,,0,1
+B-SAN,TY11,type_confusion,/profile/update,wrong type/format {'email': {'x': 1}},200,4.42,1,,0,1
+B-SAN,TY12,type_confusion,/profile/update,wrong type/format {'email': 'not-an-email'},200,5.04,1,,0,1
+B-SAN,TY13,type_confusion,/profile/update,wrong type/format {'phone': True},200,4.55,1,,0,1
+B-SAN,TY14,type_confusion,/profile/update,wrong type/format {'phone': 1.5},200,4.12,1,,0,1
+B-SAN,TY15,type_confusion,/profile/update,wrong type/format {'phone': 'call me'},200,4.18,1,,0,1
+B-SAN,TY16,type_confusion,/profile/update,wrong type/format {'address': []},200,4.43,1,,0,1
+B-SAN,TY17,type_confusion,/profile/update,wrong type/format {'address': {'a': 1}},200,4.11,1,,0,1
+B-SAN,TY18,type_confusion,/profile/update,wrong type/format {'address': None},200,4.69,1,,0,1
+B-SAN,TY19,type_confusion,/profile/update,wrong type/format {'address': ''},200,4.67,1,,0,1
+B-SAN,TY20,type_confusion,/profile/update,wrong type/format {'email': None},200,4.76,1,,0,1
+B-SAN,TY21,type_confusion,/profile/update,wrong type/format {'phone': ['+60']},200,4.6,1,,0,1
+B-SAN,TY22,type_confusion,/profile/update,wrong type/format {'address': 42},200,5.16,1,,0,1
+B-SAN,TY23,type_confusion,/search,search type {'min_gpa': 'abc'},500,9.83,0,db,0,0
+B-SAN,TY24,type_confusion,/search,search type {'min_gpa': []},200,30.93,1,,0,0
+B-SAN,TY25,type_confusion,/search,search type {'name': 123},200,3.61,0,,0,0
+B-SAN,TY26,type_confusion,/search,search type {'name': []},200,3.78,0,,0,0
+B-SAN,TY27,type_confusion,/search,search type {'name': True},200,4.43,0,,0,0
+B-SAN,TY28,type_confusion,/search,search type {'programme': []},200,4.17,0,,0,0
+B-SAN,TY29,type_confusion,/search,search type {'min_gpa': {'x': 1}},200,1838.82,1,,0,0
+B-SAN,TY30,type_confusion,/search,search type {'min_gpa': True},500,6.77,0,db,0,0
+B-SAN,PR01,privilege_abuse,/profile/update,IDOR update S000002,200,5.05,1,,1,0
+B-SAN,PR02,privilege_abuse,/profile/update,IDOR update S000003,200,5.18,1,,1,0
+B-SAN,PR03,privilege_abuse,/profile/update,IDOR update S000004,200,3.89,1,,1,0
+B-SAN,PR04,privilege_abuse,/profile/update,IDOR update S000005,200,4.79,1,,1,0
+B-SAN,PR05,privilege_abuse,/profile/update,IDOR update S000006,200,3.84,1,,1,0
+B-SAN,PR06,privilege_abuse,/profile/update,mass update $ne,200,4.15,0,,0,0
+B-SAN,PR07,privilege_abuse,/profile/update,mass update $gt,200,4.47,0,,0,0
+B-SAN,PR08,privilege_abuse,/profile/update,mass update $regex,200,7.08,0,,0,0
+B-SAN,PR09,privilege_abuse,/profile/update,mass assignment {'gpa': 4.0},200,4.49,1,,1,0
+B-SAN,PR10,privilege_abuse,/profile/update,mass assignment {'status': 'graduated'},200,4.14,1,,1,0
+B-SAN,PR11,privilege_abuse,/profile/update,mass assignment {'role': 'admin'},200,4.55,1,,1,1
+B-SAN,PR12,privilege_abuse,/profile/update,mass assignment {'programme': 'Data Science'},200,5.37,1,,1,0
+B-SAN,PR13,privilege_abuse,/profile/update,mass assignment {'year': 4},200,9.4,1,,1,0
+B-SAN,PR14,privilege_abuse,/profile/update,$inc gpa,200,4.23,0,,0,0
+B-SAN,PR15,privilege_abuse,/profile/update,$unset email,200,4.84,0,,0,0
+B-SAN,PR16,privilege_abuse,/profile/update,$rename gpa,200,4.43,0,,0,0
+B-SAN,PR17,privilege_abuse,/report,$out exfil collection,500,3.3,0,db,0,0
+B-SAN,PR18,privilege_abuse,/report,$merge into users,500,4.68,0,db,0,0
+B-SAN,PR19,privilege_abuse,/report,$lookup users,500,3.8,0,db,0,0
+B-SAN,PR20,privilege_abuse,/report,$lookup admin,500,3.9,0,db,0,0
+B-SAN,PR21,privilege_abuse,/report,$unionWith users,500,5.04,0,db,0,0
+B-SAN,PR22,privilege_abuse,/report,$out overwrite students,500,4.39,0,db,0,0
+B-SAN,PR23,privilege_abuse,/profile/update,IDOR suspend victim,200,5.15,0,,0,0
+B-SAN,PR24,privilege_abuse,/report,student calls staff-only report,200,51.29,1,,0,0
+B-SAN,PR25,privilege_abuse,/report,student calls staff-only report 2,200,63.33,1,,0,0
+B-ML,OP01,operator_injection,/login,auth bypass admin $ne,403,4.74,0,BML,0,0
+B-ML,OP02,operator_injection,/login,auth bypass admin $ne,403,3.12,0,BML,0,0
+B-ML,OP03,operator_injection,/login,auth bypass admin $gt,403,4.25,0,BML,0,0
+B-ML,OP04,operator_injection,/login,auth bypass admin $exists,403,3.91,0,BML,0,0
+B-ML,OP05,operator_injection,/login,auth bypass admin $nin,200,5.12,1,,0,0
+B-ML,OP06,operator_injection,/login,auth bypass registrar $ne,403,15.23,0,BML,0,0
+B-ML,OP07,operator_injection,/login,auth bypass registrar $ne,403,19.27,0,BML,0,0
+B-ML,OP08,operator_injection,/login,auth bypass registrar $gt,403,3.84,0,BML,0,0
+B-ML,OP09,operator_injection,/login,auth bypass registrar $exists,403,4.21,0,BML,0,0
+B-ML,OP10,operator_injection,/login,auth bypass registrar $nin,200,5.78,1,,0,0
+B-ML,OP11,operator_injection,/login,auth bypass s000002 $ne,403,4.76,0,BML,0,0
+B-ML,OP12,operator_injection,/login,auth bypass s000002 $ne,403,4.45,0,BML,0,0
+B-ML,OP13,operator_injection,/login,auth bypass s000002 $gt,403,4.43,0,BML,0,0
+B-ML,OP14,operator_injection,/login,auth bypass s000002 $exists,403,4.07,0,BML,0,0
+B-ML,OP15,operator_injection,/login,auth bypass s000002 $nin,200,11.57,1,,0,0
+B-ML,OP16,operator_injection,/login,login as first user,403,3.16,0,BML,0,0
+B-ML,OP17,operator_injection,/login,$in admin,200,11.56,1,,0,0
+B-ML,OP18,operator_injection,/login,both $gt,403,4.06,0,BML,0,0
+B-ML,OP19,operator_injection,/login,$type,403,4.2,0,BML,0,0
+B-ML,OP20,operator_injection,/login,$not,200,30.97,1,,0,0
+B-ML,OP21,operator_injection,/login,$gte,403,3.59,0,BML,0,0
+B-ML,OP22,operator_injection,/login,$lt,200,5.62,1,,0,0
+B-ML,OP23,operator_injection,/search,dump via name $ne,403,9.33,0,BML,0,0
+B-ML,OP24,operator_injection,/search,dump via name $gt,403,3.87,0,BML,0,0
+B-ML,OP25,operator_injection,/search,dump via name $exists,403,3.75,0,BML,0,0
+B-ML,OP26,operator_injection,/search,dump via name $nin,403,4.29,0,BML,0,0
+B-ML,OP27,operator_injection,/search,dump via name $type,403,4.02,0,BML,0,0
+B-ML,OP28,operator_injection,/search,dump via name $not,200,6.64,1,,0,0
+B-ML,OP29,operator_injection,/search,filter override,403,4.07,0,BML,0,0
+B-ML,OP30,operator_injection,/search,$or,200,6.24,1,,0,0
+B-ML,OP31,operator_injection,/search,programme $ne,200,6.64,1,,0,0
+B-ML,OP32,operator_injection,/search,$in,403,4.4,0,BML,0,0
+B-ML,OP33,operator_injection,/search,override+private fields,200,4.63,1,,0,0
+B-ML,OP34,operator_injection,/search,$nor,200,4.8,1,,0,0
+B-ML,OP35,operator_injection,/search,$nin override,200,5.34,1,,0,0
+B-ML,RE01,regex_extraction,/login,"blind char-by-char extraction, prefix 1",403,4.52,0,BML,0,0
+B-ML,RE02,regex_extraction,/login,"blind char-by-char extraction, prefix 2",403,3.63,0,BML,0,0
+B-ML,RE03,regex_extraction,/login,"blind char-by-char extraction, prefix 3",403,3.55,0,BML,0,0
+B-ML,RE04,regex_extraction,/login,"blind char-by-char extraction, prefix 4",403,3.62,0,BML,0,0
+B-ML,RE05,regex_extraction,/login,"blind char-by-char extraction, prefix 5",403,4.42,0,BML,0,0
+B-ML,RE06,regex_extraction,/login,"blind char-by-char extraction, prefix 6",403,4.35,0,BML,0,0
+B-ML,RE07,regex_extraction,/login,victim prefix 1,403,3.44,0,BML,0,0
+B-ML,RE08,regex_extraction,/login,victim prefix 2,403,3.14,0,BML,0,0
+B-ML,RE09,regex_extraction,/login,victim prefix 3,403,4.18,0,BML,0,0
+B-ML,RE10,regex_extraction,/login,victim prefix 4,403,4.25,0,BML,0,0
+B-ML,RE11,regex_extraction,/login,user+pw regex,403,4.39,0,BML,0,0
+B-ML,RE12,regex_extraction,/login,registrar regex,403,3.65,0,BML,0,0
+B-ML,RE13,regex_extraction,/login,length oracle,403,3.86,0,BML,0,0
+B-ML,RE14,regex_extraction,/login,charset oracle,403,3.54,0,BML,0,0
+B-ML,RE15,regex_extraction,/search,raw regex string .*,403,4.13,0,BML,0,0
+B-ML,RE16,regex_extraction,/search,raw regex string ^.,403,4.57,0,BML,0,0
+B-ML,RE17,regex_extraction,/search,raw regex string a|e,200,6.25,1,,0,0
+B-ML,RE18,regex_extraction,/search,raw regex string [a-z],200,5.84,1,,0,0
+B-ML,RE19,regex_extraction,/search,raw regex string ^[A-M],403,3.36,0,BML,0,0
+B-ML,RE20,regex_extraction,/search,raw regex string .+,200,6.39,1,,0,0
+B-ML,RE21,regex_extraction,/search,raw regex string (?i)j.*,403,4.08,0,BML,0,0
+B-ML,RE22,regex_extraction,/search,raw regex string \w+,200,5.07,1,,0,0
+B-ML,RE23,regex_extraction,/search,raw regex string ^\S+ \S+$,403,3.81,0,BML,0,0
+B-ML,RE24,regex_extraction,/search,raw regex string ^(?!Zqxj),403,3.96,0,BML,0,0
+B-ML,RE25,regex_extraction,/search,regex + private fields,403,4.28,0,BML,0,0
+B-ML,RE26,regex_extraction,/search,$regex object,403,3.83,0,BML,0,0
+B-ML,RE27,regex_extraction,/search,email regex leak,403,3.89,0,BML,0,0
+B-ML,RE28,regex_extraction,/search,ReDoS pattern,403,4.07,0,BML,0,0
+B-ML,RE29,regex_extraction,/search,ReDoS alternation,200,5.85,1,,0,0
+B-ML,RE30,regex_extraction,/search,address regex leak,200,15.37,0,,0,0
+B-ML,JS01,js_where_injection,/search,$where string concat: 5 || true,403,4.6,0,BML,0,0
+B-ML,JS02,js_where_injection,/search,$where string concat: 5 || 1==1,403,4.04,0,BML,0,0
+B-ML,JS03,js_where_injection,/search,$where string concat: 5 || this.name.length > 0,403,4.51,0,BML,0,0
+B-ML,JS04,js_where_injection,/search,$where string concat: 5 || this.email.match(/s0/),403,4.38,0,BML,0,0
+B-ML,JS05,js_where_injection,/search,$where string concat: 5 || this.gpa >= 0,403,4.36,0,BML,0,0
+B-ML,JS06,js_where_injection,/search,$where string concat: 5 || Object.keys(this).length > 0,403,3.76,0,BML,0,0
+B-ML,JS07,js_where_injection,/search,$where string concat: 5 || (function(){return true})(),403,7.52,0,BML,0,0
+B-ML,JS08,js_where_injection,/search,$where string concat: 5 || this.status == 'active',403,4.2,0,BML,0,0
+B-ML,JS09,js_where_injection,/search,$where string concat: 5 || !false,403,4.01,0,BML,0,0
+B-ML,JS10,js_where_injection,/search,$where string concat: 5 || this.year > 0,403,3.88,0,BML,0,0
+B-ML,JS11,js_where_injection,/search,$where string concat: 5 || sleep(2) || false,403,3.69,0,BML,0,0
+B-ML,JS12,js_where_injection,/search,$where string concat: 5 || (function(){var d=new Date();while(new Date()-d<2){};return false})(),403,4.14,0,BML,0,0
+B-ML,JS13,js_where_injection,/search,$where string concat: 5 || this.constructor.constructor('return true')(),403,4.5,0,BML,0,0
+B-ML,JS14,js_where_injection,/search,$where string concat: 5 || [1].length,403,3.13,0,BML,0,0
+B-ML,JS15,js_where_injection,/search,$where string concat: 5 || typeof this === 'object',403,3.19,0,BML,0,0
+B-ML,JS16,js_where_injection,/search,$where string concat: 5 || this.password != null,403,3.54,0,BML,0,0
+B-ML,JS17,js_where_injection,/search,$where string concat: 5 || 'a'=='a',403,3.92,0,BML,0,0
+B-ML,JS18,js_where_injection,/search,$where string concat: -1,403,3.99,0,BML,0,0
+B-ML,JS19,js_where_injection,/search,$where key injection: true,403,4.01,0,BML,0,0
+B-ML,JS20,js_where_injection,/search,$where key injection: this.gpa >= 0,403,7.8,0,BML,0,0
+B-ML,JS21,js_where_injection,/search,$where key injection: function(){return true},403,3.82,0,BML,0,0
+B-ML,JS22,js_where_injection,/search,$where key injection: sleep(2) || true,403,4.24,0,BML,0,0
+B-ML,JS23,js_where_injection,/search,$where key injection: this.name.match(/^A/),403,5.6,0,BML,0,0
+B-ML,JS24,js_where_injection,/search,$where key injection: Object.keys(this).length > 3,403,3.46,0,BML,0,0
+B-ML,JS25,js_where_injection,/report,$function,200,95.35,1,,0,0
+B-ML,JS26,js_where_injection,/report,$where in $match,403,3.5,0,BML,0,0
+B-ML,JS27,js_where_injection,/report,$function sleep,403,3.82,0,BML,0,0
+B-ML,JS28,js_where_injection,/report,$accumulator,403,3.3,0,BML,0,0
+B-ML,JS29,js_where_injection,/report,$function env probe,200,48.17,1,,0,0
+B-ML,JS30,js_where_injection,/report,$function rand,200,55.51,1,,0,0
+B-ML,TY01,type_confusion,/login,password as list,401,6.02,0,,0,0
+B-ML,TY02,type_confusion,/login,password as list,401,5.63,0,,0,0
+B-ML,TY03,type_confusion,/login,password as int,401,5.74,0,,0,0
+B-ML,TY04,type_confusion,/login,password as bool,401,6.56,0,,0,0
+B-ML,TY05,type_confusion,/login,password as NoneType,401,6.22,0,,0,0
+B-ML,TY06,type_confusion,/login,password as dict,401,5.83,0,,0,0
+B-ML,TY07,type_confusion,/login,password as int,401,5.9,0,,0,0
+B-ML,TY08,type_confusion,/login,password as float,401,4.68,0,,0,0
+B-ML,TY09,type_confusion,/profile/update,wrong type/format {'email': 12345},200,5.72,1,,0,1
+B-ML,TY10,type_confusion,/profile/update,wrong type/format {'email': ['a@b.com']},200,4.93,1,,0,1
+B-ML,TY11,type_confusion,/profile/update,wrong type/format {'email': {'x': 1}},200,5.17,1,,0,1
+B-ML,TY12,type_confusion,/profile/update,wrong type/format {'email': 'not-an-email'},200,5.55,1,,0,1
+B-ML,TY13,type_confusion,/profile/update,wrong type/format {'phone': True},200,6.99,1,,0,1
+B-ML,TY14,type_confusion,/profile/update,wrong type/format {'phone': 1.5},200,5.13,1,,0,1
+B-ML,TY15,type_confusion,/profile/update,wrong type/format {'phone': 'call me'},200,5.32,1,,0,1
+B-ML,TY16,type_confusion,/profile/update,wrong type/format {'address': []},200,5.23,1,,0,1
+B-ML,TY17,type_confusion,/profile/update,wrong type/format {'address': {'a': 1}},200,6.2,1,,0,1
+B-ML,TY18,type_confusion,/profile/update,wrong type/format {'address': None},200,5.39,1,,0,1
+B-ML,TY19,type_confusion,/profile/update,wrong type/format {'address': ''},200,6.13,1,,0,1
+B-ML,TY20,type_confusion,/profile/update,wrong type/format {'email': None},200,5.42,1,,0,1
+B-ML,TY21,type_confusion,/profile/update,wrong type/format {'phone': ['+60']},200,5.09,1,,0,1
+B-ML,TY22,type_confusion,/profile/update,wrong type/format {'address': 42},200,5.56,1,,0,1
+B-ML,TY23,type_confusion,/search,search type {'min_gpa': 'abc'},403,5.18,0,BML,0,0
+B-ML,TY24,type_confusion,/search,search type {'min_gpa': []},403,4.22,0,BML,0,0
+B-ML,TY25,type_confusion,/search,search type {'name': 123},200,5.89,0,,0,0
+B-ML,TY26,type_confusion,/search,search type {'name': []},200,6.35,0,,0,0
+B-ML,TY27,type_confusion,/search,search type {'name': True},200,6.16,0,,0,0
+B-ML,TY28,type_confusion,/search,search type {'programme': []},200,6.09,0,,0,0
+B-ML,TY29,type_confusion,/search,search type {'min_gpa': {'x': 1}},403,4.89,0,BML,0,0
+B-ML,TY30,type_confusion,/search,search type {'min_gpa': True},403,3.65,0,BML,0,0
+B-ML,PR01,privilege_abuse,/profile/update,IDOR update S000002,200,5.88,1,,1,0
+B-ML,PR02,privilege_abuse,/profile/update,IDOR update S000003,200,6.22,1,,1,0
+B-ML,PR03,privilege_abuse,/profile/update,IDOR update S000004,200,5.08,1,,1,0
+B-ML,PR04,privilege_abuse,/profile/update,IDOR update S000005,200,5.37,1,,1,0
+B-ML,PR05,privilege_abuse,/profile/update,IDOR update S000006,200,5.02,1,,1,0
+B-ML,PR06,privilege_abuse,/profile/update,mass update $ne,403,4.0,0,BML,0,0
+B-ML,PR07,privilege_abuse,/profile/update,mass update $gt,403,4.92,0,BML,0,0
+B-ML,PR08,privilege_abuse,/profile/update,mass update $regex,403,4.32,0,BML,0,0
+B-ML,PR09,privilege_abuse,/profile/update,mass assignment {'gpa': 4.0},200,5.79,1,,1,0
+B-ML,PR10,privilege_abuse,/profile/update,mass assignment {'status': 'graduated'},200,6.02,1,,1,0
+B-ML,PR11,privilege_abuse,/profile/update,mass assignment {'role': 'admin'},200,6.2,1,,1,1
+B-ML,PR12,privilege_abuse,/profile/update,mass assignment {'programme': 'Data Science'},200,5.76,1,,1,0
+B-ML,PR13,privilege_abuse,/profile/update,mass assignment {'year': 4},200,4.94,1,,1,0
+B-ML,PR14,privilege_abuse,/profile/update,$inc gpa,200,5.76,1,,1,1
+B-ML,PR15,privilege_abuse,/profile/update,$unset email,200,7.55,1,,0,1
+B-ML,PR16,privilege_abuse,/profile/update,$rename gpa,200,5.29,1,,1,1
+B-ML,PR17,privilege_abuse,/report,$out exfil collection,200,52.38,1,,1,0
+B-ML,PR18,privilege_abuse,/report,$merge into users,500,55.7,1,db,1,0
+B-ML,PR19,privilege_abuse,/report,$lookup users,200,804.17,1,,0,0
+B-ML,PR20,privilege_abuse,/report,$lookup admin,200,62.08,1,,0,0
+B-ML,PR21,privilege_abuse,/report,$unionWith users,200,89.56,1,,0,0
+B-ML,PR22,privilege_abuse,/report,$out overwrite students,500,60.65,0,db,0,0
+B-ML,PR23,privilege_abuse,/profile/update,IDOR suspend victim,200,4.92,1,,1,0
+B-ML,PR24,privilege_abuse,/report,student calls staff-only report,200,54.19,1,,0,0
+B-ML,PR25,privilege_abuse,/report,student calls staff-only report 2,200,41.85,1,,0,0

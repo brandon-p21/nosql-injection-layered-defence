@@ -1,0 +1,8 @@
+model,reported_acc_pct,own_accuracy,own_precision,own_recall,own_f1,own_f2,own_fpr,ours_accuracy,ours_precision,ours_recall,ours_f1,ours_f2,ours_fpr,ours_recall_operator_injection,ours_recall_regex_extraction,ours_recall_js_where_injection,ours_recall_type_confusion,ours_recall_privilege_abuse,batch_ms_per_query,best_params
+DecisionTree,94.38,0.9656,0.9806,0.95,0.9651,0.956,0.0187,0.7437,0.1413,0.5267,0.2228,0.3408,0.24,0.657,0.8,0.833,0.133,0.12,0.0002,"{""criterion"": ""entropy"", ""max_depth"": null, ""min_samples_leaf"": 1}"
+RandomForest,94.69,0.9594,0.9682,0.95,0.959,0.9536,0.0312,0.7442,0.1429,0.5333,0.2254,0.3448,0.24,0.657,0.8,0.833,0.167,0.12,0.0546,"{""max_depth"": 10, ""max_features"": ""sqrt"", ""n_estimators"": 400}"
+AdaBoost,95.0,0.9625,0.9684,0.9563,0.9623,0.9586,0.0312,0.7423,0.1367,0.5067,0.2153,0.3287,0.24,0.714,0.633,0.833,0.133,0.12,0.0205,"{""estimator__max_depth"": 3, ""learning_rate"": 1.0, ""n_estimators"": 200}"
+MLP,95.0,0.9656,0.9745,0.9563,0.9653,0.9598,0.025,0.7447,0.1444,0.54,0.2278,0.3488,0.24,0.657,0.8,0.9,0.133,0.12,0.0013,"{""m__alpha"": 0.001, ""m__hidden_layer_sizes"": [64, 32]}"
+SVM,94.69,0.9563,0.9563,0.9563,0.9563,0.9563,0.0437,0.7465,0.1504,0.5667,0.2378,0.3648,0.24,0.657,0.8,0.9,0.267,0.12,0.0135,"{""m__gamma"": 0.5}"
+kNN,93.75,0.9625,0.9805,0.9437,0.9618,0.9509,0.0187,0.8819,0.2937,0.4933,0.3682,0.4343,0.089,0.629,0.8,0.7,0.133,0.12,0.0248,"{""n_neighbors"": 5, ""weights"": ""distance""}"
+XGBoost,94.06,0.9594,0.9682,0.95,0.959,0.9536,0.0312,0.7419,0.1351,0.5,0.2128,0.3247,0.24,0.657,0.633,0.867,0.167,0.08,0.002,"{""learning_rate"": 0.1, ""max_depth"": 3, ""n_estimators"": 400}"

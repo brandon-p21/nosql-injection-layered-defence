@@ -1,0 +1,33 @@
+{
+  "mode": "c4",
+  "attack_queries_reaching_detector": 19,
+  "fit_log_size": 6009,
+  "fit_log_attack_share": 0.0014977533699450823,
+  "test_benign": 2000,
+  "test_attacks": 10,
+  "train_attack_ids": [
+    "PR05",
+    "PR03",
+    "PR02",
+    "RE29",
+    "RE24",
+    "RE15",
+    "RE23",
+    "RE17",
+    "RE16"
+  ],
+  "tp": 1,
+  "fp": 6,
+  "tn": 1994,
+  "fn": 9,
+  "precision": 0.14285714285714285,
+  "recall": 0.1,
+  "f1": 0.11764705882352941,
+  "fpr": 0.003,
+  "recall_by_group": {
+    "privilege_abuse": 0.0,
+    "regex_extraction": 0.16666666666666666
+  },
+  "score_ms_per_query": 0.874407385999973,
+  "fastforest_matches_sklearn": true
+}
