@@ -6,6 +6,9 @@ Schema Enforcement, Role-Based Access Control and Query-Log Anomaly Detection* (
 
 Everything needed to reproduce every table and figure in the paper is in this repository.
 
+## Video demo
+**YouTube:** [Watch the demo] --> (https://youtu.be/VIDEO_ID)
+
 ## What the project does
 
 A small university student portal (login, student search, profile update, staff report) is built with
