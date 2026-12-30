@@ -7,7 +7,7 @@ Schema Enforcement, Role-Based Access Control and Query-Log Anomaly Detection* (
 Everything needed to reproduce every table and figure in the paper is in this repository.
 
 ## Video demo
-**YouTube:** [Watch the demo] --> (https://youtu.be/VIDEO_ID)
+**YouTube:** [Watch the demo](https://youtu.be/OrUVz9BaskI)
 
 ## What the project does
 
@@ -43,6 +43,8 @@ solutions:
 | `baseline/NoSQLiM811_dataset.csv` | Base study dataset (CC BY 4.0, doi:10.17632/d3kc8mm247.1) |
 | `results/` | Raw outputs used in the paper (CSV/JSON) |
 | `figures/` | Figures used in the paper |
+| `make_figures.py` | Draws the result charts from the saved files in `results/` (MongoDB not needed) |
+| `Screenshots/` | The portal and database running on Windows, including the attack and defence demo |
 
 ## How to reproduce
 
